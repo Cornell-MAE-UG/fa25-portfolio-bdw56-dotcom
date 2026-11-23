@@ -7,4 +7,4 @@ image: /assets/images/Kirby.jpg
 
 ---
 
-#### I will put project material here :0
+#### Trevor, Ethan, Joaquin, Hayden, and I are taking apart a Cub Cadet 4S Trimmer
