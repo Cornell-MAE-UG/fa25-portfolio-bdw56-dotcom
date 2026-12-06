@@ -1,6 +1,6 @@
 ---
 layout: project
-title: MAE2250 Open Design Project
+title: MAE 2250 Open Design Project
 description: Group project focusing on the lanternfly infestation and their effects on the grape industry 
 technologies: [GoodNotes, Fusion360, Google Docs, Overleaf]
 image: /assets/images/lanternfly.png

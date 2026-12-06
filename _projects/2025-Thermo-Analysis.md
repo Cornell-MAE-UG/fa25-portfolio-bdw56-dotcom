@@ -1,6 +1,6 @@
 ---
 layout: project
-title: ENGRD2210 Heat Exchanger Analysis
+title: ENGRD 2210 Heat Exchanger Analysis
 description: Class project with Schematics
 technologies: [GoodNotes, GoogleDrawings]
 image: /assets/images/heat_exchanger.png
