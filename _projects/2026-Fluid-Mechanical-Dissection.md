@@ -3,7 +3,7 @@ layout: project
 title: MAE 3230 Fluid-Mechanical Dissection
 description: End of the semester fluids machines group project for third year university class
 technologies: []
-image: /assets/images/weedwacker1.png
+image: /assets/images/weedwacker2.png
 
 ---
 
