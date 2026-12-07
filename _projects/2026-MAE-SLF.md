@@ -11,6 +11,7 @@ image: /assets/images/lanternfly3.png
 [Client Report](#client-report)<br>
 <br>
 <br>
+<br>
 
 # Client Pitch 
 ### A Mechanical Approach to Quantifiable Spotted Lanternfly Egg Mass Control
