@@ -5,13 +5,16 @@ description: End of the semester systems dynamics group project for third year u
 technologies: [MATLAB]
 image: /assets/images/sailboat2.png
 ---
+**Class:** Cornell University MAE 3260 System Dynamics
+<br>
+
 **Team:** Bennett Wehibe, Ethan Moger, Alix Martini, and Flavia Capet
 
 <br>
 <br>
 <br>
 <br>
-<br>
+
 
 
 ### Overview
