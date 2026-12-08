@@ -2,7 +2,7 @@
 layout: project
 title: Fluid-Mechanical Dissection
 description: End of the class fluid dynamics group teardown and analysis of a fluid machine for university fifth semester engineering course
-technologies: [Shop tools]
+technologies: [Shop tools, Google Slides, Google Vids]
 image: /assets/images/weedwacker3.png
 ---
 **Class:** Cornell University MAE 3230 How Fluid Machines Work
@@ -16,7 +16,6 @@ image: /assets/images/weedwacker3.png
 
 ### Overview
 We disassembled and analyzed a Honda Cub Cadet 4S Trimmer to better understand its fluid-mechanical principles. Our analysis focused primarily on the Venturi within the carburetor, applying conservation of mass, Bernoulli's equation, and Reynolds and Mach number analyses to estimate fluid velocities, pressure differences, and the air-to-fuel ratio (AFR). We also evaluated the validity and limitations of our modeling assumptions and discussed how changes in component geometry would influence the system's performance.   
-
 <br>
 
 ### Individual Contributions
@@ -49,5 +48,3 @@ Through this project, I learned a more in-depth process on reverse-engineering c
 </iframe>
 
 **To watch on YouTube:** [Click Here](https://www.youtube.com/watch?v=FpWZRgsAMmM)
-
-<br>

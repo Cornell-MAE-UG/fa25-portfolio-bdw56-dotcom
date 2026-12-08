@@ -2,7 +2,7 @@
 layout: project
 title: Sailboat Heading Control System
 description: End of the class systems dynamics group project for university fifth semester engineering course
-technologies: [MATLAB]
+technologies: [MATLAB, Google Drawings, Google Docs]
 image: /assets/images/sailboat2.png
 ---
 **Class:** Cornell University MAE 3260 System Dynamics
@@ -43,6 +43,4 @@ We have selected to analyze sailboat autopilot via a heading control system. We 
 </video>
 
 **To download in MP4 format:** <a href="{{ '/assets/simulation.mp4' | relative_url }}" download>Click Here</a>
-
-<br>
 
