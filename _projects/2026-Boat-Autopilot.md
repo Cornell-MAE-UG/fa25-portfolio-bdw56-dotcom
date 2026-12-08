@@ -17,9 +17,9 @@ We have selected to analyze sailboat autopilot via a heading control system. We 
 <iframe
   src="{{ '/assets/MAE 3260 Final Group Work Report.pdf' | relative_url }}"
   width="100%"
-  height="800px"
+  height="600px"
   style="border: none;">
 </iframe>
 
-To open and download in PDF format: [Click Here]({{ "/assets/Bennett Wehibe College Resume.pdf" | relative_url }})
+To open and download in PDF format: [Click Here]({{ "/assets/MAE 3260 Final Group Work Report.pdf" | relative_url }})
 
