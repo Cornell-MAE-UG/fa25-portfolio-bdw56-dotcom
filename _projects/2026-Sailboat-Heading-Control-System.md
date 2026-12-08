@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Sailboat Heading Control System
-description: End of the semester systems dynamics group project for fifth semester university class
+description: End of the class systems dynamics group project for university fifth semester engineering course
 technologies: [MATLAB]
 image: /assets/images/sailboat2.png
 ---

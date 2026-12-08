@@ -1,13 +1,22 @@
 ---
 layout: project
-title: MAE 3230 Fluid-Mechanical Dissection
-description: End of the semester fluids machines group project for third year university class
-technologies: []
+title: Fluid-Mechanical Dissection
+description: End of the class fluid dynamics group teardown and analysis of a fluid-mechanical tool for university fifth semester engineering course
+technologies: [Shop tools]
 image: /assets/images/weedwacker3.png
 ---
+**Class:** Cornell University MAE 3230 How Fluid Machines Work
+<br>
+
+**Team:** Bennett Wehibe, Ethan Moger, Hayden Bergschneider, Joaquin Perez, and Trevor Crouse
+
+<br>
+<br>
+<br>
+<br>
 
 ### Overview
-Alongside my four engineering teammates - Trevor, Ethan, Joaquin, and Hayden - we disassembled and analyzed a Honda Cub Cadet 4S Trimmer to better understand its fluid-mechanical principles. Our analysis focused primarily on the Venturi within the carburetor, applying conservation of mass, Bernoulli's equation, and Reynolds and Mach number analyses to estimate fluid velocities, pressure differences, and the air-to-fuel ratio (AFR). We also evaluated the validity and limitations of our modeling assumptions and discussed how changes in component geometry would influence the system's performance.
+We disassembled and analyzed a Honda Cub Cadet 4S Trimmer to better understand its fluid-mechanical principles. Our analysis focused primarily on the Venturi within the carburetor, applying conservation of mass, Bernoulli's equation, and Reynolds and Mach number analyses to estimate fluid velocities, pressure differences, and the air-to-fuel ratio (AFR). We also evaluated the validity and limitations of our modeling assumptions and discussed how changes in component geometry would influence the system's performance.
 <br>
 
 ### Individual Contributions
@@ -15,3 +24,25 @@ My contributions included disassembling and documenting the teardown of the trim
 <br>
 Through this project, I learned a more in-depth process on reverse-engineering complex systems, how to evaluate theoretical models compared to any system's real-world behavior, and how to connect quantitative analysis to practical engineering design trade-offs.
 
+### Fluid Machine Teardown 
+<iframe
+  width="100%"
+  style="aspect-ratio: 16/9; border: none; border-radius: 8px;"
+  src="https://www.youtube.com/embed/_yzMNhmpTUE"
+  title="Teardown Video"
+  allowfullscreen>
+</iframe>
+
+**To watch on YouTube:** [Click Here](https://www.youtube.com/watch?v=_yzMNhmpTUE)
+
+### Fluid Machine Analysis
+
+<iframe
+  width="100%"
+  style="aspect-ratio: 16/9; border: none; border-radius: 8px;"
+  src="https://www.youtube.com/embed/FpWZRgsAMmM"
+  title="Analysis Video"
+  allowfullscreen>
+</iframe>
+
+**To watch on YouTube:** [Click Here](https://www.youtube.com/watch?v=FpWZRgsAMmM)
