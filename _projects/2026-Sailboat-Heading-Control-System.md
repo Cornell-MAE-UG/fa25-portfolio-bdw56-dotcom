@@ -44,3 +44,5 @@ We have selected to analyze sailboat autopilot via a heading control system. We 
 
 **To download in MP4 format:** <a href="{{ '/assets/simulation.mp4' | relative_url }}" download>Click Here</a>
 
+<br>
+
