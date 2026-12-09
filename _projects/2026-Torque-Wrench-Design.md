@@ -23,11 +23,10 @@ image: /assets/images/torque_wrench2.png
 <br>
 
 **Team:** I completed this assignment on my own   
+<br>
 
-<br>
-<br>
-<br>
-<br>
+[Baseline Design](#baseline-design)<br>
+[Personal Design](#personal-design)<br>
 
 
 ## Baseline Design
@@ -198,7 +197,8 @@ favorable machinability, recyclability, and corrosion
 resistance. These additional considerations introduce 
 engineering trade-offs between mechanical performance, 
 manufacturability, economic feasibility, and environmental 
-impact.
+impact.   
+
 <br>
 
 **<u>MATLAB Evaluation</u>**   
@@ -248,7 +248,7 @@ fetch("{{ '/assets/TorqueWrench_Output.txt' | relative_url }}")
   });
 </script>
 
-As seen above, Tthe maximum normal stress and load point deflection obtained from the analytical hand calculations are
+As seen above, Tthe maximum normal stress and load point deflection obtained from the analytical hand calculations are:
 
 $$
 \boxed{\sigma_{\max} = 35.56 \ \text{ksi}}
@@ -259,3 +259,6 @@ $$
 <br>
 
 #### FEM Results
+
+
+## Personal Design
