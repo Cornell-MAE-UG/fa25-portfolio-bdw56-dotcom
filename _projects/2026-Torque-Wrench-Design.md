@@ -38,7 +38,7 @@ section, fixed at the drive and subjected to a transverse point
 load at a distance $L$ from the drive.
 <br>
 
-#### Hand Calculation Results
+##### Hand Calculation Results
 
 **<u>Static Stress and Deflection Analysis</u>**
 
@@ -135,7 +135,42 @@ $$
 
 <br>
 
-**<u>Design Objective and Constraints</u>**
+**<u>Environmental and Economic Analysis</u>**
+
+In addition to mechanical performance, the weight and material 
+cost of the wrench were evaluated to account for practical 
+manufacturing and economic considerations.
+
+The volume of the rectangular wrench handle is
+
+$$
+V = Lbh
+$$
+
+The weight of the wrench handle is
+
+$$
+W = \rho V
+\quad \Longrightarrow \quad
+\boxed{W = \rho Lbh}
+$$
+
+The total material cost is
+
+$$
+C = c_m W
+\quad \Longrightarrow \quad
+\boxed{C = c_m \rho Lbh}
+$$
+
+where $\rho$ is the material density and $c_m$ is the material 
+cost per unit weight. Recyclability, machinability, and 
+resistance to fresh water corrosion were also considered 
+during material selection.
+
+<br>
+
+**<u>Design Objective and Constraints**</u>
 
 The primary design objective is to maximize the load point 
 deflection at the rated torque while maintaining sufficient 
@@ -147,7 +182,7 @@ $$
 }
 $$
 
-Subject to:
+Subject to the following mechanical constraints:
 
 $$
 \begin{aligned}
@@ -158,10 +193,25 @@ X_S &\geq 1.5
 \end{aligned}
 $$
 
+Beyond these mechanical requirements, the design also aims 
+to minimize weight and material cost while maintaining 
+favorable machinability, recyclability, and corrosion 
+resistance. These additional considerations introduce 
+engineering trade-offs between mechanical performance, 
+manufacturability, economic feasibility, and environmental 
+impact.
+
+The governing equations were implemented in MATLAB to 
+evaluate the baseline design and iterate material properties 
+and geometric dimensions to develop an improved torque wrench.
+<br>
+
+**<u>MATLAB Evaluation</u>**
+
 These governing equations were implemented in MATLAB to 
 evaluate the baseline design and iterate material properties 
 and geometric dimensions to develop an improved torque wrench.
 
 <br>
 
-#### FEM Results
+##### FEM Results
