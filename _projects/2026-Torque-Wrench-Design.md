@@ -170,7 +170,7 @@ during material selection.
 
 <br>
 
-**<u>Design Objective and Constraints**</u>
+**<u>Design Objective and Constraints</u>**
 
 The primary design objective is to maximize the load point 
 deflection at the rated torque while maintaining sufficient 
