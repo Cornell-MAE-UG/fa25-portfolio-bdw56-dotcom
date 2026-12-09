@@ -22,7 +22,7 @@ image: /assets/images/torque_wrench2.png
 **Class:** Cornell University MAE 3270 Mechanics of Engineering Materials   
 <br>
 
-**Team:** I did this assignment by myself   
+**Team:** I completed this assignment on my own   
 
 <br>
 <br>
@@ -36,6 +36,7 @@ For the initial analytical design, the torque wrench handle was
 modeled as a cantilever beam with a uniform rectangular cross 
 section, fixed at the drive and subjected to a transverse point 
 load at a distance $L$ from the drive.
+<br>
 
 #### Hand Calculation Results
 
