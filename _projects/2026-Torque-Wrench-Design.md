@@ -27,6 +27,7 @@ image: /assets/images/torque_wrench2.png
 
 [Baseline Design](#baseline-design)<br>
 [Personal Design](#personal-design)<br>
+<br>
 
 
 ## Baseline Design
@@ -260,5 +261,7 @@ $$
 
 #### FEM Results
 
+<br>
+<br>
 
 ## Personal Design
