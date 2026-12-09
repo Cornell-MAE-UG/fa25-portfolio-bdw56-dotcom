@@ -205,13 +205,14 @@ impact.
 
 The governing equations were implemented in MATLAB to evaluate the baseline design's mechanical performance, safety factors, and environmental and economic considerations.
 
+**----INPUT----**
 <pre style="max-height: 450px; overflow: auto; border-radius: 8px;"><code id="matlab-code" class="language-matlab"></code></pre>
 
 **To download the MATLAB script:** <a href="{{ '/assets/TorqueWrench_MAE3270.m' | relative_url }}" download>Click Here</a>
 
 <br>
 
-<u>MATLAB Output</u>
+**----OUTPUT----**
 <pre id="matlab-output" style="padding: 20px; border-radius: 8px; overflow: auto;"></pre>
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
