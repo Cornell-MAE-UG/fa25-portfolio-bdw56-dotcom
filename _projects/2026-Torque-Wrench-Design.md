@@ -248,6 +248,14 @@ fetch("{{ '/assets/TorqueWrench_Output.txt' | relative_url }}")
   });
 </script>
 
+As seen above, Tthe maximum normal stress and load point deflection obtained from the analytical hand calculations are
+
+$$
+\boxed{\sigma_{\max} = 35.56 \ \text{ksi}}
+\qquad
+\boxed{u = 0.421 \ \text{in}}
+$$
+
 <br>
 
 #### FEM Results
