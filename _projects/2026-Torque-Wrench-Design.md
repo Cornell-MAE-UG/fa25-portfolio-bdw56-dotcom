@@ -2,7 +2,7 @@
 layout: project
 title: Torque Wrench Design
 description: End of the class materials torque wrench design project for university fifth semester engineering course
-technologies: [MATLAB, Granta, Ansys]
+technologies: [MATLAB, Granta, Ansys, Fusion 360]
 image: /assets/images/torque_wrench2.png
 ---
 <script>
@@ -29,204 +29,138 @@ image: /assets/images/torque_wrench2.png
 <br>
 <br>
 
+
 ### Baseline Design
+
 For the initial analytical design, the torque wrench handle was 
 modeled as a cantilever beam with a uniform rectangular cross 
-section, fixed at the drive and subjected to a point 
+section, fixed at the drive and subjected to a transverse point 
 load at a distance $L$ from the drive.
 
 #### Hand Calculation Results
 
-<u>Static Stress and Deflection Analysis </u>
+**<u>Static Stress and Deflection Analysis</u>**
 
-- The applied force, $P$, was determined from the rated torque, $T$, 
-and the distance from the drive to the load application point, $L$:
-
-$$
-P = \frac{T}{L}
-$$
-
-- The area moment of inertia of the rectangular cross section:
+The applied force, area moment of inertia, and maximum 
+bending moment are defined as
 
 $$
-I = \frac{bh^3}{12}
-$$
-
-where $b$ is the thickness and $h$ is the width of the wrench handle 
-in the direction of bending.
-
-- The maximum bending moment occurs at the fixed end.
-
-$$
+P = \frac{T}{L}, \qquad
+I = \frac{bh^3}{12}, \qquad
 M_{\max} = PL = T
 $$
 
-- The maximum normal stress due to bending:
+Maximum bending stress:
 
 $$
 \sigma_{\max} = \frac{M_{\max}c}{I}
+\quad \xrightarrow{c=h/2} \quad
+\boxed{\sigma_{\max} = \frac{6T}{bh^2}}
 $$
 
-where the distance from the neutral axis to the outermost surface is
-
-$$
-c = \frac{h}{2}
-$$
-
-Substituting and simplifying yields
-
-$$
-\sigma_{\max} = \frac{6T}{bh^2}
-$$
-
-- Using Euler-Bernoulli beam theory, the deflection at the load 
-application point is
+Load point deflection:
 
 $$
 u = \frac{PL^3}{3EI}
+\quad \Longrightarrow \quad
+\boxed{u = \frac{4TL^2}{Ebh^3}}
 $$
 
-- Substituting the expressions for the applied force and area 
-moment of inertia yields
+Static safety factor:
 
 $$
-u = \frac{4TL^2}{Ebh^3}
-$$
-
-- The static safety factor is calculated as
-
-$$
+\boxed{
 X_o = \frac{\sigma_{\mathrm{failure}}}{\sigma_{\max}}
+}
+\quad \geq 2
 $$
 
 where the failure strength corresponds to the yield strength 
-for a ductile material or the appropriate fracture strength 
-for a brittle material.   
+for ductile materials or the appropriate fracture strength 
+for brittle materials.
+
 <br>
 
-**The design must satisfy:**
+**<u>Fracture Mechanics Analysis</u>**
 
-$$
-X_o \geq 2
-$$
-
-<u>Fracture Mechanics Analysis</u>
-
-- To account for the presence of a potential surface flaw, an 
-initial crack depth of 0.04 inches was assumed. The Mode I 
-stress intensity factor was approximated using
+Assuming an initial crack depth of $a = 0.04$ in and an 
+approximate geometry correction factor of $F = 1.12$:
 
 $$
 K_I = F\sigma_{\max}\sqrt{\pi a}
 $$
 
-where $a$ is the crack depth and $F$ is the approximate 
-geometry correction factor where in this design case:
-
-$$
-F = 1.12
-$$
-
-- The fracture safety factor is therefore
-
 $$
 X_K = \frac{K_{IC}}{K_I}
-$$
-
-where substituting the expression for the stress intensity factor yields
-
-$$
+\quad \Longrightarrow \quad
+\boxed{
 X_K = \frac{K_{IC}}
 {1.12\sigma_{\max}\sqrt{\pi a}}
-$$  
+}
+\quad \geq 2
+$$
+
 <br>
 
-- The design must satisfy:
+**<u>Fatigue Analysis</u>**
 
-$$
-X_K \geq 2
-$$
-
-<u>Fatigue Analysis</u>
-The torque wrench is required to withstand fully reversed 
-loading for $10^5$ cycles at its rated torque:
-
-$$
-T_{\max} = 600 \ \mathrm{in \cdot lbf}
-$$
-
-$$
-T_{\min} = -600 \ \mathrm{in \cdot lbf}
-$$
-
-- The stress ratio is
+The wrench must withstand fully reversed loading of 
+$T = \pm 600$ in-lbf for $10^5$ cycles.
 
 $$
 R = \frac{\sigma_{\min}}{\sigma_{\max}} = -1
 $$
 
-- The mean stress is
-
 $$
-\sigma_m = \frac{\sigma_{\max}+\sigma_{\min}}{2} = 0
-$$
-
-- The alternating stress amplitude is
-
-$$
-\sigma_a = \frac{\sigma_{\max}-\sigma_{\min}}{2}
+\sigma_m =
+\frac{\sigma_{\max}+\sigma_{\min}}{2} = 0
 $$
 
-where for fully reversed loading, this simplifies to
-
 $$
+\sigma_a =
+\frac{\sigma_{\max}-\sigma_{\min}}{2}
+\quad \Longrightarrow \quad
 \sigma_a = \sigma_{\max}
 $$
 
-- The fatigue safety factor is calculated using the material's 
-fatigue strength at $10^5$ cycles under fully reversed loading.
-
 $$
 X_S = \frac{\sigma_{\mathrm{fatigue}}}{\sigma_a}
-$$   
+\quad \Longrightarrow \quad
+\boxed{
+X_S = \frac{\sigma_{\mathrm{fatigue}}}{\sigma_{\max}}
+}
+\quad \geq 1.5
+$$
+
 <br>
 
-**The design must satisfy:**
+**<u>Design Objective and Constraints</u>**
+
+The primary design objective is to maximize the load point 
+deflection at the rated torque while maintaining sufficient 
+resistance to static failure, fracture, and fatigue.
 
 $$
-X_S \geq 1.5
-$$
-
-### Design Objective and Constraints
-
-The primary design objective is to maximize the deflection 
-of the wrench handle at its rated torque while maintaining 
-sufficient resistance to static failure, fracture, and fatigue.
-
-$$
+\boxed{
 \text{Maximize} \quad u = \frac{4TL^2}{Ebh^3}
+}
 $$
 
-Subject to the following constraints:
+Subject to:
 
 $$
-u \geq 1 \ \mathrm{in}
-$$
-
-$$
-X_o \geq 2
-$$
-
-$$
-X_K \geq 2
-$$
-
-$$
-X_S \geq 1.5
+\begin{aligned}
+u   &\geq 1 \ \mathrm{in} \\
+X_o &\geq 2 \\
+X_K &\geq 2 \\
+X_S &\geq 1.5
+\end{aligned}
 $$
 
 These governing equations were implemented in MATLAB to 
 evaluate the baseline design and iterate material properties 
 and geometric dimensions to develop an improved torque wrench.
+
+<br>
 
 #### FEM Results
