@@ -5,19 +5,6 @@ description: End of the class materials torque wrench design project for univers
 technologies: [MATLAB, Granta, Ansys]
 image: /assets/images/torque_wrench2.png
 ---
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']],
-      displayMath: [['$$', '$$'], ['\\[', '\\]']]
-    }
-  };
-</script>
-
-<script
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
-  async>
-</script>
 
 **Class:** Cornell University MAE 3270 Mechanics of Engineering Materials   
 <br>
@@ -224,3 +211,17 @@ $$
 These governing equations were implemented in MATLAB to 
 evaluate the baseline design and iterate material properties 
 and geometric dimensions to develop an improved torque wrench.
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+
+<script
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+  async>
+</script>
