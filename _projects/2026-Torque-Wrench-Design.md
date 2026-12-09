@@ -204,10 +204,52 @@ impact.
 <br>
 
 **<u>MATLAB Evaluation</u>**
+The governing equations were implemented in MATLAB to evaluate the baseline design's mechanical performance, safety factors, and environmental and economic considerations.
 
-These governing equations were implemented in MATLAB to 
-evaluate the baseline design and iterate material properties 
-and geometric dimensions to develop an improved torque wrench.
+<pre style="max-height: 450px; overflow: auto; border-radius: 8px;"><code id="matlab-code" class="language-matlab"></code></pre>
+
+**To download the MATLAB script:** <a href="{{ '/assets/TorqueWrench_MAE3270.m' | relative_url }}" download>Click Here</a>
+
+<br>
+
+<pre id="matlab-output" style="padding: 20px; border-radius: 8px; overflow: auto;"></pre>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+
+<script>
+fetch("{{ '/assets/TorqueWrench_MAE3270.m' | relative_url }}")
+  .then(response => {
+    if (!response.ok) throw new Error("File not found");
+    return response.text();
+  })
+  .then(data => {
+    const code = document.getElementById("matlab-code");
+    code.textContent = data;
+    if (window.hljs) hljs.highlightElement(code);
+  })
+  .catch(() => {
+    document.getElementById("matlab-code").textContent =
+      "MATLAB script could not be loaded.";
+  });
+
+fetch("{{ '/assets/TorqueWrench_Output.txt' | relative_url }}")
+  .then(response => {
+    if (!response.ok) throw new Error("File not found");
+    return response.text();
+  })
+  .then(data => {
+    document.getElementById("matlab-output").textContent = data;
+  })
+  .catch(() => {
+    document.getElementById("matlab-output").textContent =
+      "MATLAB output could not be loaded.";
+  });
+</script>
+
+<br>
 
 <br>
 

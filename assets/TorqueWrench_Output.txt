@@ -1,0 +1,17 @@
+Material: M42 Steel
+
+---Stress and Deflection Analysis---
+load point deflection = 0.421 in (fails this criterion)
+max normal stress = 35.56 ksi
+
+---Safety Factor Results---
+safety factor for strength = 10.4
+safety factor for crack growth = 1.06 (fails this criterion)
+safety factor for fatigue = 4.22
+
+---Environmental and Economic Factors---
+weight = 1.04 lb
+material cost = $6.26
+Recyclable, yes
+Resistance to fresh water corrosion, acceptable
+machinability rating, average
