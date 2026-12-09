@@ -31,15 +31,14 @@ image: /assets/images/torque_wrench2.png
 
 
 ## Baseline Design
-
 For the initial analytical design, the torque wrench handle was 
 modeled as a cantilever beam with a uniform rectangular cross 
 section, fixed at the drive and subjected to a transverse point 
-load at a distance $L$ from the drive.
+load at a distance $L$ from the drive.    
+
 <br>   
 
 #### Hand Calculation Results
-
 **<u>Static Stress and Deflection Analysis</u>**
 
 The applied force, area moment of inertia, and maximum 
@@ -200,7 +199,6 @@ resistance. These additional considerations introduce
 engineering trade-offs between mechanical performance, 
 manufacturability, economic feasibility, and environmental 
 impact.
-
 <br>
 
 **<u>MATLAB Evaluation</u>**   
