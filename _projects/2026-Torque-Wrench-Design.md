@@ -30,15 +30,15 @@ image: /assets/images/torque_wrench2.png
 <br>
 
 
-### Baseline Design
+## Baseline Design
 
 For the initial analytical design, the torque wrench handle was 
 modeled as a cantilever beam with a uniform rectangular cross 
 section, fixed at the drive and subjected to a transverse point 
 load at a distance $L$ from the drive.
-<br>
+<br>   
 
-##### Hand Calculation Results
+#### Hand Calculation Results
 
 **<u>Static Stress and Deflection Analysis</u>**
 
@@ -203,7 +203,8 @@ impact.
 
 <br>
 
-**<u>MATLAB Evaluation</u>**
+**<u>MATLAB Evaluation</u>**   
+
 The governing equations were implemented in MATLAB to evaluate the baseline design's mechanical performance, safety factors, and environmental and economic considerations.
 
 <pre style="max-height: 450px; overflow: auto; border-radius: 8px;"><code id="matlab-code" class="language-matlab"></code></pre>
@@ -212,6 +213,7 @@ The governing equations were implemented in MATLAB to evaluate the baseline desi
 
 <br>
 
+**MATLAB Output**
 <pre id="matlab-output" style="padding: 20px; border-radius: 8px; overflow: auto;"></pre>
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
@@ -251,6 +253,4 @@ fetch("{{ '/assets/TorqueWrench_Output.txt' | relative_url }}")
 
 <br>
 
-<br>
-
-##### FEM Results
+#### FEM Results
