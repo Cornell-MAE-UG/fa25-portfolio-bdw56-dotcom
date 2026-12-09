@@ -211,7 +211,7 @@ The governing equations were implemented in MATLAB to evaluate the baseline desi
 
 <br>
 
-**MATLAB Output**
+<u>MATLAB Output</u>
 <pre id="matlab-output" style="padding: 20px; border-radius: 8px; overflow: auto;"></pre>
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
