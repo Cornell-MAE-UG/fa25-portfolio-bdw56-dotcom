@@ -5,6 +5,20 @@ description: End of the class materials torque wrench design project for univers
 technologies: [MATLAB, Granta, Ansys]
 image: /assets/images/torque_wrench2.png
 ---
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+
+<script
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+  async>
+</script>
+
 **Class:** Cornell University MAE 3270 Mechanics of Engineering Materials   
 <br>
 
@@ -17,14 +31,12 @@ image: /assets/images/torque_wrench2.png
 
 
 ## Analytical Modeling and Governing Equations
-
 For the initial analytical design, the torque wrench handle was 
 modeled as a cantilever beam with a uniform rectangular cross 
 section, fixed at the drive and subjected to a transverse point 
 load at a distance $L$ from the drive.
 
 ### Static Stress and Deflection Analysis
-
 The applied force, $P$, was determined from the rated torque, $T$, 
 and the distance from the drive to the load application point, $L$.
 
