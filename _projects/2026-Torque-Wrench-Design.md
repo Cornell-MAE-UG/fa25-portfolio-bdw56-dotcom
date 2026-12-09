@@ -165,7 +165,7 @@ $$
 
 where $\rho$ is the material density and $c_m$ is the material 
 cost per unit weight. Recyclability, machinability, and 
-resistance to fresh water corrosion were also considered 
+resistance to fresh water corrosion are also considered 
 during material selection.
 
 <br>
@@ -201,9 +201,6 @@ engineering trade-offs between mechanical performance,
 manufacturability, economic feasibility, and environmental 
 impact.
 
-The governing equations were implemented in MATLAB to 
-evaluate the baseline design and iterate material properties 
-and geometric dimensions to develop an improved torque wrench.
 <br>
 
 **<u>MATLAB Evaluation</u>**
