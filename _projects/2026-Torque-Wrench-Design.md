@@ -259,6 +259,7 @@ $$
 
 <br>
 
+
 #### Finite Element Analysis (FEM)
 
 A static structural analysis was conducted in ANSYS to evaluate 
@@ -272,7 +273,7 @@ the baseline torque wrench design under the rated torque.
   <div style="width: 96%; text-align: center;">
     <img src="{{ '/assets/images/Baseline_Torque_Wrench_Deflection.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
     <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
-      Figure 1. Baseline Model ANSYS Deflection
+      Figure 1: Baseline Model ANSYS Deflection
     </span>
   </div>
 
@@ -288,19 +289,23 @@ $$
 
 **<u>Normal Stress Analysis</u>**
 
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2%;">
+<div style="display: flex; justify-content: center; margin-bottom: 20px;">
 
-  <div style="width: 48%; text-align: center; margin-bottom: 20px;">
+  <div style="width: 96%; text-align: center;">
     <img src="{{ '/assets/images/Baseline_Torque_Wrench_Stress.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
     <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
-      Figure 2. Probed Baseline Model ANSYS Stress
+      Figure 2: Probed Baseline Model ANSYS Stress
     </span>
   </div>
 
-  <div style="width: 48%; text-align: center; margin-bottom: 20px;">
+</div>
+
+<div style="display: flex; justify-content: center; margin-bottom: 20px;">
+
+  <div style="width: 96%; text-align: center;">
     <img src="{{ '/assets/images/Baseline_Torque_Wrench_ZoomStress.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
     <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
-      Figure 3. Zoomed Baseline Model ANSYS Stress
+      Figure 3: Zoomed Baseline Model ANSYS Stress
     </span>
   </div>
 
@@ -317,6 +322,98 @@ Probed normal stress along the wrench handle:
 $$
 \boxed{\sigma_{\mathrm{probe,FEM}} = 35.511 \ \text{ksi}}
 $$
+
+<br>
+
+#### Comparison of Analytical and FEM Results
+
+**<u>Maximum Normal Stress</u>**
+
+*How do the FEM and hand calculated maximum normal stresses 
+compare? If they differ significantly, why?*
+
+The FEM analysis predicted a significantly larger maximum 
+normal stress than the analytical hand calculations. The 
+percent difference between the two results is
+
+$$
+\%\text{ Difference} =
+\frac{|96.156-35.56|}
+{\frac{96.156+35.56}{2}}\times100
+$$
+
+$$
+\boxed{\%\text{ Difference} = 92.01\%}
+$$
+
+This discrepancy is primarily attributed to the geometric 
+simplifications made in the analytical model. The hand 
+calculations treat the wrench handle as a uniform rectangular 
+cantilever beam, whereas ANSYS applies three-dimensional 
+elasticity theory to the actual geometry. As seen in Figure 3, 
+the abrupt change in geometry at the interface between the 
+square drive and handle introduces a localized stress 
+concentration that is not captured by conventional beam theory.
+
+However, probing the normal stress along the handle near the 
+drive yields a value of 35.511 ksi. Comparing this value to 
+the analytical prediction gives
+
+$$
+\%\text{ Difference} =
+\frac{|35.511-35.56|}
+{\frac{35.511+35.56}{2}}\times100
+$$
+
+$$
+\boxed{\%\text{ Difference} = 0.14\%}
+$$
+
+The close agreement between these values demonstrates that 
+the analytical model accurately predicts the nominal bending 
+stress away from the localized stress concentration. This 
+also highlights the importance of incorporating a fillet 
+between the square drive and handle in the improved design 
+to reduce the maximum local stress.
+
+<br>
+
+**<u>Load Point Deflection</u>**
+
+*How do the FEM and hand calculated displacements compare? 
+If they differ, why?*
+
+The FEM analysis predicted a slightly larger load point 
+deflection than the analytical hand calculations. The 
+percent difference between the two results is
+
+$$
+\%\text{ Difference} =
+\frac{|0.4667-0.421|}
+{\frac{0.4667+0.421}{2}}\times100
+$$
+
+$$
+\boxed{\%\text{ Difference} = 10.30\%}
+$$
+
+The difference can be attributed to several assumptions made 
+in the analytical beam model. Euler-Bernoulli beam theory 
+assumes that plane sections remain plane and perpendicular 
+to the neutral axis, neglecting deformation due to transverse 
+shear. In contrast, ANSYS utilizes three-dimensional elasticity 
+theory and accounts for these additional deformation effects.
+
+Furthermore, the analytical model assumes an ideally fixed 
+cross-section at the base of the cantilever, whereas the FEM 
+model constrains the upper portion of the square drive. This 
+allows for additional deformation near the drive-handle 
+interface, contributing to the larger predicted displacement.
+
+Despite these differences, the relatively close agreement 
+suggests that the analytical model provides a reasonable 
+approximation of the wrench's overall deflection and is 
+suitable for preliminary design iterations.
 
 <br>
 
