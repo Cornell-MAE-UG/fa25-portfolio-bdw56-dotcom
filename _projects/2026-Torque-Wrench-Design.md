@@ -28,7 +28,8 @@ image: /assets/images/torque_wrench2.png
 [Baseline Design](#baseline-design)<br>
 [Personal Design](#personal-design)<br>
 <br>
-
+<br>
+<br>
 
 ## Baseline Design
 For the initial analytical design, the torque wrench handle was 
@@ -327,10 +328,8 @@ $$
 
 #### Comparison of Analytical and FEM Results
 
-**<u>Maximum Normal Stress</u>**
-
-*How do the FEM and hand calculated maximum normal stresses 
-compare? If they differ significantly, why?*
+***How do the FEM and hand calculated maximum normal stresses 
+compare? If they differ significantly, why?***
 
 The FEM analysis predicted a significantly larger maximum 
 normal stress than the analytical hand calculations. The 
@@ -378,10 +377,8 @@ to reduce the maximum local stress.
 
 <br>
 
-**<u>Load Point Deflection</u>**
-
-*How do the FEM and hand calculated displacements compare? 
-If they differ, why?*
+***How do the FEM and hand calculated displacements compare? 
+If they differ, why?***
 
 The FEM analysis predicted a slightly larger load point 
 deflection than the analytical hand calculations. The 
