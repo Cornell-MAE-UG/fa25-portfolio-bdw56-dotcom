@@ -261,7 +261,65 @@ $$
 
 #### FEM Results
 
+### Finite Element Analysis (FEM)
+
+A static structural analysis was conducted in ANSYS to evaluate 
+the load point deflection and normal stress distribution of 
+the baseline torque wrench design under the rated torque.
+
+**<u>Load Point Deflection</u>**
+
+<div style="display: flex; justify-content: center; margin-bottom: 20px;">
+
+  <div style="width: 96%; text-align: center;">
+    <img src="{{ '/assets/images/Baseline_Torque_Wrench_Deflection.webp' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
+      Figure 1. Baseline Model ANSYS Deflection
+    </span>
+  </div>
+
+</div>
+
+Maximum load point deflection obtained from ANSYS:
+
+$$
+\boxed{u_{\mathrm{FEM}} = 0.4667 \ \text{in}}
+$$
+
 <br>
+
+**<u>Normal Stress Analysis</u>**
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2%;">
+
+  <div style="width: 48%; text-align: center; margin-bottom: 20px;">
+    <img src="{{ '/assets/images/Baseline_Torque_Wrench_Stress.webp' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
+      Figure 2. Probed Baseline Model ANSYS Stress
+    </span>
+  </div>
+
+  <div style="width: 48%; text-align: center; margin-bottom: 20px;">
+    <img src="{{ '/assets/images/Baseline_Torque_Wrench_ZoomStress.webp' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
+      Figure 3. Zoomed Baseline Model ANSYS Stress
+    </span>
+  </div>
+
+</div>
+
+Maximum normal stress obtained from ANSYS:
+
+$$
+\boxed{\sigma_{\max,\mathrm{FEM}} = 96.156 \ \text{ksi}}
+$$
+
+Probed normal stress along the wrench handle:
+
+$$
+\boxed{\sigma_{\mathrm{probe,FEM}} = 35.511 \ \text{ksi}}
+$$
+
 <br>
 
 ## Personal Design
