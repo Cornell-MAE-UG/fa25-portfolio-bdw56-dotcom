@@ -326,7 +326,7 @@ $$
 
 <br>
 
-#### Comparison of Analytical and FEM Results
+#### Questions
 
 ***How do the FEM and hand calculated maximum normal stresses 
 compare? If they differ significantly, why?***
