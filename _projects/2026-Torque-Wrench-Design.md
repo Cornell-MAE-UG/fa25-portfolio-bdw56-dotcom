@@ -35,9 +35,7 @@ image: /assets/images/torque_wrench2.png
 For the initial analytical design, the torque wrench handle was 
 modeled as a cantilever beam with a uniform rectangular cross 
 section, fixed at the drive and subjected to a transverse point 
-load at a distance $L$ from the drive.    
-
-<br>   
+load at a distance $L$ from the drive.      
 
 #### Hand Calculation Results
 **<u>Static Stress and Deflection Analysis</u>**
@@ -78,9 +76,7 @@ $$
 
 where the failure strength corresponds to the yield strength 
 for ductile materials or the appropriate fracture strength 
-for brittle materials.
-
-<br>
+for brittle materials.    
 
 **<u>Fracture Mechanics Analysis</u>**
 
@@ -99,9 +95,7 @@ X_K = \frac{K_{IC}}
 {1.12\sigma_{\max}\sqrt{\pi a}}
 }
 \quad \geq 2
-$$
-
-<br>
+$$    
 
 **<u>Fatigue Analysis</u>**
 
@@ -131,9 +125,7 @@ X_S = \frac{\sigma_{\mathrm{fatigue}}}{\sigma_a}
 X_S = \frac{\sigma_{\mathrm{fatigue}}}{\sigma_{\max}}
 }
 \quad \geq 1.5
-$$
-
-<br>
+$$    
 
 **<u>Environmental and Economic Analysis</u>**
 
@@ -166,9 +158,7 @@ $$
 where $\rho$ is the material density and $c_m$ is the material 
 cost per unit weight. Recyclability, machinability, and 
 resistance to fresh water corrosion are also considered 
-during material selection.
-
-<br>
+during material selection.   
 
 **<u>Design Objective and Constraints</u>**
 
@@ -200,8 +190,6 @@ resistance. These additional considerations introduce
 engineering trade-offs between mechanical performance, 
 manufacturability, economic feasibility, and environmental 
 impact.   
-
-<br>
 
 **<u>MATLAB Evaluation</u>**   
 
@@ -261,7 +249,7 @@ $$
 <br>
 
 
-#### Finite Element Analysis (FEM)
+#### Finite Element Analysis (FEM) Results
 
 A static structural analysis was conducted in ANSYS to evaluate 
 the load point deflection and normal stress distribution of 
@@ -399,7 +387,7 @@ the analytical model accurately predicts the nominal bending
 stress away from the localized stress concentration. This 
 also highlights the importance of incorporating a fillet 
 between the square drive and handle in the improved design 
-to reduce the maximum local stress.
+to reduce the maximum local stress.   
 
 <br>
 
