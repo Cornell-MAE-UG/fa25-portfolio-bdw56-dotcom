@@ -19,10 +19,10 @@ image: /assets/images/torque_wrench2.png
   async>
 </script>
 
-**Class:** Cornell University MAE 3270 Mechanics of Engineering Materials   
+**Class:** Cornell University MAE 3270 Mechanics of Engineering Materials
 <br>
 
-**Team:** I completed this assignment on my own   
+**Team:** I completed this assignment on my own
 <br>
 
 [Baseline Design](#baseline-design)<br>
