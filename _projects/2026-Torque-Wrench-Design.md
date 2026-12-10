@@ -272,7 +272,7 @@ the baseline torque wrench design under the rated torque.
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
 
   <div style="width: 96%; text-align: center;">
-    <img src="{{ '/assets/images/Baseline_Torque_Wrench_Deflection.webp' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <img src="{{ '/assets/images/Baseline_Torque_Wrench_Deflection.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
     <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
       Figure 1. Baseline Model ANSYS Deflection
     </span>
@@ -293,14 +293,14 @@ $$
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2%;">
 
   <div style="width: 48%; text-align: center; margin-bottom: 20px;">
-    <img src="{{ '/assets/images/Baseline_Torque_Wrench_Stress.webp' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <img src="{{ '/assets/images/Baseline_Torque_Wrench_Stress.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
     <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
       Figure 2. Probed Baseline Model ANSYS Stress
     </span>
   </div>
 
   <div style="width: 48%; text-align: center; margin-bottom: 20px;">
-    <img src="{{ '/assets/images/Baseline_Torque_Wrench_ZoomStress.webp' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <img src="{{ '/assets/images/Baseline_Torque_Wrench_ZoomStress.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
     <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
       Figure 3. Zoomed Baseline Model ANSYS Stress
     </span>
