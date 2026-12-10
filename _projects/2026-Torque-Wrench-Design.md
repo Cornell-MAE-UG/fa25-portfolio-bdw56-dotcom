@@ -37,6 +37,8 @@ modeled as a cantilever beam with a uniform rectangular cross
 section, fixed at the drive and subjected to a transverse point 
 load at a distance $L$ from the drive.      
 
+<br>
+
 #### Hand Calculation Results
 **<u>Static Stress and Deflection Analysis</u>**
 
@@ -272,9 +274,7 @@ Maximum load point deflection obtained from ANSYS:
 
 $$
 \boxed{u_{\mathrm{FEM}} = 0.4667 \ \text{in}}
-$$
-
-<br>
+$$   
 
 **<u>Normal Stress Analysis</u>**
 
