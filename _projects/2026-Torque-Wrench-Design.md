@@ -259,9 +259,7 @@ $$
 
 <br>
 
-#### FEM Results
-
-### Finite Element Analysis (FEM)
+#### Finite Element Analysis (FEM)
 
 A static structural analysis was conducted in ANSYS to evaluate 
 the load point deflection and normal stress distribution of 
