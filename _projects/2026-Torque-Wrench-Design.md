@@ -327,6 +327,32 @@ $$
 <br>
 
 #### Questions
+***How do the FEM and hand calculated displacements compare? 
+If they differ, why?***
+
+The FEM analysis predicted a slightly larger load point 
+deflection than the analytical hand calculations. The 
+percent difference between the two results is
+
+$$
+\%\text{ Difference} =
+\frac{|0.4667-0.421|}
+{\frac{0.4667+0.421}{2}}\times100
+$$
+
+$$
+\boxed{\%\text{ Difference} = 10.30\%}
+$$
+
+The difference can be attributed to several assumptions made 
+in the analytical beam model. For one, it assumes that plane sections remain plane and perpendicular to the neutral axis, neglecting deformation due to transverse shear. In contrast, ANSYS utilizes three-dimensional elasticity theory and accounts for these additional deformation effects.   
+
+Furthermore, the analytical model assumes a fixed cross-section at the base of the cantilever whereas the FEM model constrains the upper portion of the square drive. This allows for additional deformation near the drive-handle interface, contributing to the larger predicted displacement.   
+
+Despite these differences, the relatively close agreement 
+suggests that the analytical model provides a reasonable 
+approximation of the wrench's overall deflection and is 
+suitable for preliminary design iterations.   
 
 ***How do the FEM and hand calculated maximum normal stresses 
 compare? If they differ significantly, why?***
@@ -374,43 +400,6 @@ stress away from the localized stress concentration. This
 also highlights the importance of incorporating a fillet 
 between the square drive and handle in the improved design 
 to reduce the maximum local stress.
-
-<br>
-
-***How do the FEM and hand calculated displacements compare? 
-If they differ, why?***
-
-The FEM analysis predicted a slightly larger load point 
-deflection than the analytical hand calculations. The 
-percent difference between the two results is
-
-$$
-\%\text{ Difference} =
-\frac{|0.4667-0.421|}
-{\frac{0.4667+0.421}{2}}\times100
-$$
-
-$$
-\boxed{\%\text{ Difference} = 10.30\%}
-$$
-
-The difference can be attributed to several assumptions made 
-in the analytical beam model. Euler-Bernoulli beam theory 
-assumes that plane sections remain plane and perpendicular 
-to the neutral axis, neglecting deformation due to transverse 
-shear. In contrast, ANSYS utilizes three-dimensional elasticity 
-theory and accounts for these additional deformation effects.
-
-Furthermore, the analytical model assumes an ideally fixed 
-cross-section at the base of the cantilever, whereas the FEM 
-model constrains the upper portion of the square drive. This 
-allows for additional deformation near the drive-handle 
-interface, contributing to the larger predicted displacement.
-
-Despite these differences, the relatively close agreement 
-suggests that the analytical model provides a reasonable 
-approximation of the wrench's overall deflection and is 
-suitable for preliminary design iterations.
 
 <br>
 
