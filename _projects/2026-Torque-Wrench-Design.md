@@ -394,6 +394,9 @@ to reduce the maximum local stress.
 
 <br>
 
+
+<br>
+
 ### Personal Design
 
 After evaluating the baseline torque wrench, I sought to 
@@ -419,30 +422,6 @@ Using the Level 3 material database in Granta EduPack,
 I progressively narrowed the available materials through 
 tree selection, property restrictions, and graphical 
 material selection.
-
-#### Tree and Limit Selection
-
-**<u>Tree Selection</u>**
-
-The initial material database was narrowed to metals and 
-alloys due to their suitability for load-bearing mechanical 
-applications and their ability to withstand repeated loading.
-
-**<u>Limit Selection</u>**
-
-Additional restrictions were applied based on the 
-environmental and manufacturing requirements of the 
-torque wrench:
-
-- Recyclability: Yes
-- Freshwater resistance: Acceptable or better
-- Machinability: Average or better
-
-These restrictions eliminated materials that were unsuitable 
-for the intended application before evaluating their 
-mechanical performance.
-
-<br>
 
 #### Material Performance Indices
 
@@ -527,7 +506,39 @@ $$
 
 <br>
 
-#### Graphical Material Selection
+#### Granta Material Screening Process
+
+Using the established material performance indices and 
+additional design requirements, I conducted a three-step 
+material screening process in Granta EduPack. Each step 
+progressively narrowed the material database to identify 
+the most promising candidates for the redesigned torque wrench.
+
+**<u>Step 1 – Tree Selection</u>**
+
+The initial material database was narrowed to metals and 
+alloys due to their suitability for load-bearing mechanical 
+applications and their ability to withstand repeated loading.
+
+**<u>Step 2 – Limit Selection</u>**
+
+Additional restrictions were applied based on the 
+environmental and manufacturing requirements of the 
+torque wrench:
+
+- Recyclability: Yes
+- Freshwater resistance: Acceptable or better
+- Machinability: Average or better
+
+These restrictions eliminated materials that were unsuitable 
+for the intended application before evaluating their 
+mechanical performance.
+
+**<u>Step 3 – Graphical Selection</u>**
+
+Following the tree and limit selection stages, the remaining 
+materials were evaluated graphically using the three 
+previously established material performance indices.
 
 Each material performance index was evaluated using a 
 logarithmic material property chart in Granta. Rearranging 
@@ -552,7 +563,7 @@ below the line were eliminated during graphical screening.
 
 <br>
 
-**<u>Stage 1 – Resistance to Yielding</u>**
+**Stage 1 – Resistance to Yielding**
 
 $$
 M_1=\frac{\sigma_y}{E}
@@ -593,7 +604,7 @@ deformation before yielding.
 
 <br>
 
-**<u>Stage 2 – Resistance to Fracture</u>**
+**Stage 2 – Resistance to Fracture**
 
 $$
 M_2=\frac{K_{IC}}{E}
@@ -635,7 +646,7 @@ to fracture in the presence of an existing crack.
 
 <br>
 
-**<u>Stage 3 – Resistance to Fatigue</u>**
+**Stage 3 – Resistance to Fatigue**
 
 $$
 M_3=\frac{\sigma_f}{E}
@@ -680,9 +691,9 @@ was subsequently estimated using the corresponding
 fatigue strength model curves to match the actual design 
 requirements.
 
-Following these three graphical selection stages, six 
-promising candidate materials were highlighted and labeled, 
-as shown in Figures 4–6.
+Following the tree, limit, and graphical selection stages, 
+six promising candidate materials were highlighted and 
+labeled, as shown in Figures 4–6.
 
 These selection lines served as preliminary screening 
 criteria rather than strict mechanical design constraints. 
@@ -813,7 +824,7 @@ For relative comparison within this group of materials,
 the following approximate classifications were used:
 
 - Poor: Below 100 sfm
-- Moderate: 100–200 sfm
+- Moderate: 100 to below 200 sfm
 - Good: 200–300 sfm
 - Very good: Above 300 sfm
 
@@ -846,8 +857,8 @@ fracture resistance was one of the primary limitations
 identified in the baseline design.
 
 Furthermore, Aluminum 7475-T7351 possessed the lowest 
-density among the six candidate materials, a relatively 
-low material cost, and favorable machinability.
+reported density range among the six candidate materials, 
+a relatively low material cost, and favorable machinability.
 
 The titanium alloys offered greater overall mechanical 
 strength and fracture resistance; however, their higher 
