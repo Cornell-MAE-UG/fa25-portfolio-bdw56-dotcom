@@ -680,18 +680,12 @@ withstand repeated elastic loading.
 Fatigue strength at $10^7$ cycles was used for initial 
 graphical screening. Fatigue strength at $10^5$ cycles 
 was subsequently estimated using the corresponding 
-fatigue strength model curves to match the actual design 
+fatigue strength model curves (from Granta database) to match the actual design 
 requirements.
 
 Following the tree, limit, and graphical selection stages, 
 six promising candidate materials were highlighted and 
 labeled, as shown in Figures 4–6.
-
-These selection lines served as preliminary screening 
-criteria rather than strict mechanical design constraints. 
-Materials whose property ranges intersected the selection 
-lines remained eligible for further investigation, with 
-final verification performed during geometric optimization.    
 
 **<u>Candidate Material Comparison</u>**
 
@@ -743,7 +737,7 @@ Granta for further comparison.
 
 | Material | Young's Modulus (Mpsi) | Yield Strength (ksi) | Fracture Toughness (ksi√in) | Fatigue Strength at 10⁵ Cycles (ksi) | Density (lb/in³) | Price ($/lb) | Machinability Speed (sfm) |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Al 7475-T7351** | 10.3–10.8 | 50–61.9 | 42.2–52 | ~34–46 | 0.100–0.102 | 2.57–2.87 | 250 |
+| Al 7475-T7351 | 10.3–10.8 | 50–61.9 | 42.2–52 | ~34–46 | 0.100–0.102 | 2.57–2.87 | 250 |
 | Al 7055-T7751 | 9.72–10.3 | 80.1–89.2 | 24–30 | ~45–56 | 0.103–0.105 | 2.64–2.93 | 210 |
 | Al 7010-T7451 | 10.2–10.7 | 52.1–61.9 | 22.8–31.9 | ~39–51 | 0.101–0.103 | 2.59–2.89 | 300 |
 | Ti-6Al-7Nb | 14.5–16.0 | 130–131 | 61.9–68.3 | ~96–102 | 0.163–0.164 | 15.6–17.9 | 60 |
@@ -824,7 +818,7 @@ manufacturing costs under comparable machining conditions.
 
 After comparing the mechanical, physical, economic, 
 and manufacturing properties of the six candidate materials, 
-I selected Aluminum 7475-T7351 for further design optimization.
+I selected **Aluminum 7475-T7351** for further design optimization.
 
 Although Aluminum 7055-T7751 exhibited greater yield 
 strength and Aluminum 7010-T7451 exhibited a higher 
@@ -836,7 +830,7 @@ This was particularly important because insufficient
 fracture resistance was one of the primary limitations 
 identified in the baseline design.
 
-Furthermore, Aluminum 7475-T7351 possessed the lowest 
+Furthermore, **Aluminum 7475-T7351** possessed the lowest 
 reported density range among the six candidate materials, 
 a relatively low material cost, and favorable machinability.
 
