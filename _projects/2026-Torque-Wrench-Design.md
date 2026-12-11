@@ -397,14 +397,14 @@ to reduce the maximum local stress.
 
 <br>
 
-### Personal Design
+## Personal Design
 
 After evaluating the baseline torque wrench, I sought to 
 develop an improved design that satisfies all mechanical 
 requirements while reducing weight and material cost. 
 This process involved selecting a more suitable material 
 using Granta EduPack, optimizing the wrench's dimensions 
-using MATLAB, developing a three-dimensional CAD model 
+using MATLAB, developing a 3D CAD model 
 in Fusion 360, and validating the final design through 
 finite element analysis in ANSYS.
 
