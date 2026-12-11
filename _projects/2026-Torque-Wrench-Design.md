@@ -315,7 +315,7 @@ $$
 <br>
 
 #### Questions
-***How do the FEM and hand calculated displacements compare? 
+***1. How do the FEM and hand calculated displacements compare? 
 If they differ, why?***
 
 The FEM analysis predicted a slightly larger load point 
@@ -342,7 +342,7 @@ suggests that the analytical model provides a reasonable
 approximation of the wrench's overall deflection and is 
 suitable for preliminary design iterations.   
 
-***How do the FEM and hand calculated maximum normal stresses 
+***2. How do the FEM and hand calculated maximum normal stresses 
 compare? If they differ significantly, why?***
 
 The FEM analysis predicted a significantly larger maximum 
@@ -1284,7 +1284,7 @@ Additional surface treatments could be considered to improve corrosion resistanc
 
 #### Reflection
 
-**<u>1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?</u>**
+***1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?***
 
 Beyond the factors considered in this project, I would evaluate the environmental impact of material extraction, manufacturing energy consumption, material waste, and the overall service life of the torque wrench.     
 
@@ -1292,25 +1292,19 @@ From an economic standpoint, I would consider machining costs, labor, tooling, p
 
 I would also prioritize user safety through ergonomic handle design, reliable torque indication, and protection against unexpected failure. Surface finish, grip comfort, and overall appearance would also influence the marketability of the product.    
 
-<br>
-
-**<u>2. What additional information, knowledge, and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?</u>**
+***2. What additional information, knowledge, and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?***
 
 I would need to develop a greater understanding of manufacturing processes, machining tolerances, heat treatments, and surface finishing techniques. Additionally, I would need to investigate the industry standards governing torque wrench accuracy, calibration, and safety.      
 
-Further knowledge of fatigue testing and experimental validation would allow me to better evaluate the reliability of the square drive and handle. A more detailed understanding of manufacturing economics would also be necessary to accurately estimate the total production cost.
+Further knowledge of fatigue testing and experimental validation would allow me to better evaluate the reliability of the square drive and handle. A more detailed understanding of manufacturing economics would also be necessary to accurately estimate the total production cost.    
 
-<br>
-
-**<u>3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?</u>**
+***3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?***
 
 I would seek guidance from experienced engineers, machinists, and other professionals with relevant industry experience either within Cornell or elsewhere. I would also consult engineering handbooks, peer-reviewed publications, manufacturer specifications, and industry standards published by trsuted organizations such as ASTM.    
 
-Additionally, I would pursue hands-on experience through prototyping, machining, and experimental testing to develop a better understanding of the relationship between theoretical engineering principles and practical manufacturing limitations.
+Additionally, I would pursue hands-on experience through prototyping, machining, and experimental testing to develop a better understanding of the relationship between theoretical engineering principles and practical manufacturing limitations.    
 
-<br>
-
-*8<u>4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?</u>**
+***4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?***
 
 Lifelong learning is essential because technologies, materials, manufacturing processes, and industry standards are constantly evolving. This project demonstrated that even a seemingly simple mechanical component requires knowledge across multiple areas of engineering to develop a reliable and commercially viable product.    
 
