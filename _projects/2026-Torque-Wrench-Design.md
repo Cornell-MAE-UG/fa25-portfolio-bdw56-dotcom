@@ -1276,7 +1276,7 @@ This cost represents the estimated raw material cost of the finished geometry on
   Table 5: Environmental and Economic Properties
 </span>
 
-Aluminum 7475-T7351 satisfies the environmental and manufacturing screening criteria established during material selection in Granta. Its recyclability allows the material to be recovered at the end of the product's service life, while its machinability makes conventional manufacturing methods feasible. Its corrosion resistance is also beneficial for maintaining the durability of the wrench when exposed to moisture during use.
+Aluminum 7475-T7351 satisfies the environmental and manufacturing screening criteria established during material selection in Granta. Its recyclability allows the material to be recovered at the end of the product's service life, while its machinability makes conventional manufacturing methods feasible. Its corrosion resistance is also beneficial for maintaining the durability of the wrench when exposed to fresh water moisture.
 
 Additional surface treatments could be considered to improve corrosion resistance and wear resistance, particularly around the square drive.
 
