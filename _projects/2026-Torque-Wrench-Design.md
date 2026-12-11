@@ -391,115 +391,166 @@ to reduce the maximum local stress.
 
 <br>
 
-## Personal Design
 
-### Material Selection – Ansys Granta EduPack
+<br>
 
-The initial M42 steel design failed to satisfy the minimum deflection and fracture safety factor requirements. Therefore, I used Ansys Granta EduPack (Level 3) to identify alternative materials that would increase the sensitivity of the torque wrench while maintaining sufficient resistance to yielding, fracture, and fatigue.
+### Personal Design
 
-#### Establishing Material Performance Indices
+After evaluating the baseline torque wrench, I sought to 
+develop an improved design that satisfies all mechanical 
+requirements while reducing weight and material cost. 
+This process involved selecting a more suitable material 
+using Granta EduPack, optimizing the wrench's dimensions 
+using MATLAB, developing a three-dimensional CAD model 
+in Fusion 360, and validating the final design through 
+finite element analysis in ANSYS.
 
-The primary objective of the torque wrench is to maximize elastic deflection while satisfying the established mechanical constraints. Using the material selection methodology discussed in lecture, the first two material performance indices were derived for static failure and fracture.
+<br>
 
-**<u>Material Index 1 – Static Failure</u>**
+### Material Selection
 
-Starting with the deflection and maximum bending stress equations:
+The first step in improving the baseline design was 
+identifying a material that provides an appropriate balance 
+between elastic deformation, resistance to yielding, fracture 
+toughness, fatigue resistance, weight, cost, and 
+manufacturability.
 
-$$
-u=\frac{TL^2}{3EI}
-\quad \Longrightarrow \quad
-I=\frac{TL^2}{3Eu}
-$$
+Using the Level 3 material database in Granta EduPack, 
+I progressively narrowed the available materials through 
+tree selection, property restrictions, and graphical 
+material selection.
 
-$$
-\sigma_{\max}=\frac{Th}{2I}
-\quad \Longrightarrow \quad
-\sigma_{\max}=\frac{3Euh}{2L^2}
-$$
+#### Tree and Limit Selection
 
-Applying the static safety factor constraint:
+**<u>Tree Selection</u>**
 
-$$
-\sigma_{\max}\leq\frac{\sigma_y}{X_o}
-\quad \Longrightarrow \quad
-u\leq\frac{2L^2}{3hX_o}
-\left(\frac{\sigma_y}{E}\right)
-$$
+The initial material database was narrowed to metals and 
+alloys due to their suitability for load-bearing mechanical 
+applications and their ability to withstand repeated loading.
 
-Therefore, to maximize deflection while preventing yielding, the following material index should be maximized:
+**<u>Limit Selection</u>**
+
+Additional restrictions were applied based on the 
+environmental and manufacturing requirements of the 
+torque wrench:
+
+- Recyclability: Yes
+- Freshwater resistance: Acceptable or better
+- Machinability: Average or better
+
+These restrictions eliminated materials that were unsuitable 
+for the intended application before evaluating their 
+mechanical performance.
+
+<br>
+
+#### Material Performance Indices
+
+The torque wrench must undergo sufficient elastic deflection 
+while maintaining adequate resistance to yielding, fracture, 
+and fatigue failure.
+
+The first two material performance indices, obtained from 
+course lecture material, relate yield strength and fracture 
+toughness to Young's modulus:
 
 $$
 \boxed{M_1=\frac{\sigma_y}{E}}
-$$
-
-**<u>Material Index 2 – Fracture</u>**
-
-Following a similar approach using the fracture mechanics constraint:
-
-$$
-K_I=1.12\sigma_{\max}\sqrt{\pi a}
-\leq\frac{K_{IC}}{X_K}
-$$
-
-Substituting the maximum bending stress expression and rearranging:
-
-$$
-u\leq
-\frac{2L^2}{3hX_K(1.12)\sqrt{\pi a}}
-\left(\frac{K_{IC}}{E}\right)
-$$
-
-Therefore, to maximize deflection while preventing crack growth under the assumed fracture model:
-
-$$
+\qquad
 \boxed{M_2=\frac{K_{IC}}{E}}
 $$
 
-**<u>Material Index 3 – Fatigue</u>**
+Maximizing these indices favors materials capable of 
+undergoing greater elastic deformation while maintaining 
+resistance to yielding and fracture.
 
-Although the first two material indices were established in lecture, an additional material index was developed to account for the fatigue constraint. Since the torque wrench experiences fully reversed loading ($R=-1$), the alternating stress is equivalent to the maximum bending stress.
+Because the torque wrench must also withstand repeated, 
+fully reversed loading, a third material performance 
+index was developed based on the fatigue constraint.
+
+For fully reversed loading:
 
 $$
-\sigma_a=\sigma_{\max}
-\leq\frac{\sigma_f}{X_S}
+R=-1
+\quad \Longrightarrow \quad
+\sigma_m=0,\qquad \sigma_a=\sigma_{\max}
 $$
 
-Following the same substitution and rearrangement process:
+The fatigue safety factor is therefore:
 
 $$
-u\leq\frac{2L^2}{3hX_S}
-\left(\frac{\sigma_f}{E}\right)
+X_S=\frac{\sigma_f}{\sigma_{\max}}
 $$
 
-Therefore, the third material index to maximize is:
+Combining the governing equations for bending stress 
+and elastic deflection:
+
+$$
+\sigma_{\max}=\frac{6T}{bh^2}
+\qquad
+u=\frac{4TL^2}{Ebh^3}
+$$
+
+$$
+\frac{\sigma_{\max}}{E}
+=\frac{3uh}{2L^2}
+$$
+
+Substituting into the fatigue safety factor equation:
+
+$$
+X_S=
+\frac{\sigma_f}{E}
+\left(\frac{2L^2}{3uh}\right)
+$$
+
+For a given geometry and deflection, maximizing the 
+fatigue safety factor requires maximizing the ratio of 
+fatigue strength to Young's modulus:
 
 $$
 \boxed{M_3=\frac{\sigma_f}{E}}
 $$
 
-where $\sigma_f$ represents the fatigue strength at the required design life of $10^5$ cycles.
-
-Collectively, these three material indices favor materials capable of undergoing significant elastic deformation without experiencing yielding, fracture, or fatigue failure. They serve as initial material screening criteria before further geometric optimization.
-
-#### Material Screening Process
-
-Using Ansys Granta EduPack, I progressively narrowed the material database through three types of selection stages:
-
-- **Tree Selection:** Restricted the material database to relevant metallic material families suitable for the structural application.
-- **Limit Selection:** Filtered materials based on practical design considerations, including corrosion resistance, machinability, and recyclability.
-- **Graphical Selection:** Compared the remaining materials using the three established material performance indices.
-
-Since each material index takes the form of a mechanical strength property divided by Young's modulus, rearranging and taking the logarithm produces:
+The three material performance indices used for graphical 
+selection were therefore:
 
 $$
-M=\frac{Y}{E}
-\quad \Longrightarrow \quad
-\log(Y)=\log(E)+\log(M)
+\boxed{
+M_1=\frac{\sigma_y}{E},
+\qquad
+M_2=\frac{K_{IC}}{E},
+\qquad
+M_3=\frac{\sigma_f}{E}
+}
 $$
 
-Consequently, each material index can be represented by a selection line with a slope of 1 on a logarithmic material property chart. Materials located above the selection line possess higher material index values and are therefore more desirable for maximizing elastic deflection relative to the corresponding failure constraint.
+<br>
 
 #### Graphical Material Selection
+
+Each material performance index was evaluated using a 
+logarithmic material property chart in Granta. Rearranging 
+each index into the general form:
+
+$$
+M=\frac{y}{x}
+\quad \Longrightarrow \quad
+y=Mx
+$$
+
+Taking the logarithm of both sides:
+
+$$
+\log(y)=\log(x)+\log(M)
+$$
+
+This produces a straight selection line with a slope of 1 
+on a log-log chart. Materials above the line possess higher 
+material performance indices, while materials entirely 
+below the line were eliminated during graphical screening.
+
+<br>
 
 **<u>Stage 1 – Resistance to Yielding</u>**
 
@@ -509,17 +560,38 @@ M_1=\frac{\sigma_y}{E}
 \sigma_y=M_1E
 $$
 
-<div style="text-align:center; margin:20px 0;">
-  <img src="{{ '/assets/images/torque_granta_yield.png' | relative_url }}"
-       alt="Yield strength versus Young's modulus"
-       style="width:95%; border-radius:6px;">
-  <p style="font-size:0.9em; color:gray;">
-    Figure: Yield strength versus Young's modulus with a
-    slope-1 material selection line and six labeled candidate materials.
-  </p>
+A selection line with a slope of 1 was positioned at 
+approximately:
+
+$$
+(E,\sigma_y)=(20\text{ Mpsi},100\text{ ksi})
+$$
+
+This established a minimum screening index of:
+
+$$
+M_{1,\min}
+=\frac{100\times10^3}{20\times10^6}
+\quad \Longrightarrow \quad
+\boxed{M_{1,\min}=0.005}
+$$
+
+Materials above this line provide greater yield strength 
+relative to their stiffness, allowing for greater elastic 
+deformation before yielding.
+
+<div style="display: flex; justify-content: center; margin-bottom: 20px;">
+
+  <div style="width: 96%; text-align: center;">
+    <img src="{{ '/assets/images/torque_granta_yield.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
+      Figure 4: Granta Yield Strength vs. Young's Modulus
+    </span>
+  </div>
+
 </div>
 
-Materials above the selection line exhibit a greater ratio of yield strength to Young's modulus, allowing for increased elastic deflection before yielding.
+<br>
 
 **<u>Stage 2 – Resistance to Fracture</u>**
 
@@ -529,17 +601,39 @@ M_2=\frac{K_{IC}}{E}
 K_{IC}=M_2E
 $$
 
-<div style="text-align:center; margin:20px 0;">
-  <img src="{{ '/assets/images/torque_granta_fracture.png' | relative_url }}"
-       alt="Fracture toughness versus Young's modulus"
-       style="width:95%; border-radius:6px;">
-  <p style="font-size:0.9em; color:gray;">
-    Figure: Fracture toughness versus Young's modulus with a
-    slope-1 material selection line and six labeled candidate materials.
-  </p>
+A selection line with a slope of 1 was positioned at 
+approximately:
+
+$$
+(E,K_{IC})=
+(10\text{ Mpsi},30\text{ ksi}\sqrt{\text{in}})
+$$
+
+This established a minimum screening index of:
+
+$$
+M_{2,\min}
+=\frac{30\times10^3}{10\times10^6}
+\quad \Longrightarrow \quad
+\boxed{M_{2,\min}=0.003\sqrt{\text{in}}}
+$$
+
+Materials above this line provide greater fracture 
+toughness relative to their stiffness, improving resistance 
+to fracture in the presence of an existing crack.
+
+<div style="display: flex; justify-content: center; margin-bottom: 20px;">
+
+  <div style="width: 96%; text-align: center;">
+    <img src="{{ '/assets/images/torque_granta_fracture.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
+      Figure 5: Granta Fracture Toughness vs. Young's Modulus
+    </span>
+  </div>
+
 </div>
 
-Materials above the selection line possess greater fracture toughness relative to their stiffness, allowing for increased deflection while maintaining resistance to crack growth.
+<br>
 
 **<u>Stage 3 – Resistance to Fatigue</u>**
 
@@ -549,52 +643,330 @@ M_3=\frac{\sigma_f}{E}
 \sigma_f=M_3E
 $$
 
-<div style="text-align:center; margin:20px 0;">
-  <img src="{{ '/assets/images/torque_granta_fatigue.png' | relative_url }}"
-       alt="Fatigue strength versus Young's modulus"
-       style="width:95%; border-radius:6px;">
-  <p style="font-size:0.9em; color:gray;">
-    Figure: Fatigue strength at 10<sup>7</sup> cycles versus
-    Young's modulus with a slope-1 material selection line
-    and six labeled candidate materials.
-  </p>
+A selection line with a slope of 1 was positioned at 
+approximately:
+
+$$
+(E,\sigma_f)=(10\text{ Mpsi},30\text{ ksi})
+$$
+
+This established a minimum screening index of:
+
+$$
+M_{3,\min}
+=\frac{30\times10^3}{10\times10^6}
+\quad \Longrightarrow \quad
+\boxed{M_{3,\min}=0.003}
+$$
+
+Materials above this line provide greater fatigue strength 
+relative to their stiffness, improving their ability to 
+withstand repeated elastic loading.
+
+<div style="display: flex; justify-content: center; margin-bottom: 20px;">
+
+  <div style="width: 96%; text-align: center;">
+    <img src="{{ '/assets/images/torque_granta_fatigue.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
+      Figure 6: Granta Fatigue Strength at 10⁷ Cycles vs. Young's Modulus
+    </span>
+  </div>
+
 </div>
 
-Materials above the selection line exhibit greater fatigue strength relative to their stiffness. Fatigue strength at $10^7$ cycles was used for initial graphical screening, while the fatigue strength model at $10^5$ cycles and $R=-1$ was used for the subsequent quantitative comparison to match the actual design requirements.
+Fatigue strength at $10^7$ cycles was used for initial 
+graphical screening. Fatigue strength at $10^5$ cycles 
+was subsequently estimated using the corresponding 
+fatigue strength model curves to match the actual design 
+requirements.
+
+Following these three graphical selection stages, six 
+promising candidate materials were highlighted and labeled, 
+as shown in Figures 4–6.
+
+These selection lines served as preliminary screening 
+criteria rather than strict mechanical design constraints. 
+Materials whose property ranges intersected the selection 
+lines remained eligible for further investigation, with 
+final verification performed during geometric optimization.
+
+<br>
 
 #### Candidate Material Comparison
 
-Following the graphical screening process, six promising candidate materials were identified, consisting of three aluminum alloys and three titanium alloys. Their mechanical, physical, and economic properties were extracted from the Granta material database for further comparison.
+The six candidate materials consisted of three aluminum 
+alloys and three titanium alloys. Their mechanical, physical, 
+economic, and manufacturing properties were obtained from 
+Granta for further comparison.
 
-<div style="overflow-x:auto;" markdown="1">
+<style>
+.material-table-container {
+  overflow-x: auto;
+  margin: 20px 0 8px 0;
+}
 
-| Material | Young's Modulus (Mpsi) | Yield Strength (ksi) | Fracture Toughness (ksi√in) | Fatigue Strength at 10⁵ Cycles (ksi) | Density (lb/in³) | Price ($/lb) |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| Al 7475-T7351 | 10.3–10.8 | 50–61.9 | 42.2–52 | ~34–46 | 0.100–0.102 | 2.57–2.87 |
-| Al 7055-T7751 | 9.72–10.3 | 80.1–89.2 | 24–30 | ~45–56 | 0.103–0.105 | 2.64–2.93 |
-| Al 7010-T7451 | 10.2–10.7 | 52.1–61.9 | 22.8–31.9 | ~39–51 | 0.101–0.103 | 2.59–2.89 |
-| Ti-6Al-7Nb | 14.5–16.0 | 130–131 | 61.9–68.3 | ~96–102 | 0.163–0.164 | 15.6–17.9 |
-| Ti-13Nb-13Zr | 11.1–11.8 | 114–133 | 58–59.6 | ~79–104 | 0.168–0.184 | 22.3–25.0 |
-| Ti-12Mo-6Zr-2Fe | 9.16–13.1 | 130–157 | 80.1–83.7 | ~85–117 | 0.180–0.181 | 13.9–15.2 |
+.material-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.80em;
+}
+
+.material-table-container th,
+.material-table-container td {
+  border: 1px solid #999 !important;
+  padding: 10px 8px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.material-table-container th {
+  font-weight: bold;
+  background-color: rgba(128, 128, 128, 0.15);
+}
+
+.material-table-container td {
+  font-weight: normal;
+  background-color: transparent;
+}
+
+.material-table-container td:first-child {
+  text-align: left;
+}
+
+.material-table-container td strong {
+  font-weight: bold;
+}
+</style>
+
+<div class="material-table-container" markdown="1">
+
+| Material | Young's Modulus (Mpsi) | Yield Strength (ksi) | Fracture Toughness (ksi√in) | Fatigue Strength at 10⁵ Cycles (ksi) | Density (lb/in³) | Price ($/lb) | Machinability Speed (sfm) |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Al 7475-T7351** | 10.3–10.8 | 50–61.9 | 42.2–52 | ~34–46 | 0.100–0.102 | 2.57–2.87 | 250 |
+| Al 7055-T7751 | 9.72–10.3 | 80.1–89.2 | 24–30 | ~45–56 | 0.103–0.105 | 2.64–2.93 | 210 |
+| Al 7010-T7451 | 10.2–10.7 | 52.1–61.9 | 22.8–31.9 | ~39–51 | 0.101–0.103 | 2.59–2.89 | 300 |
+| Ti-6Al-7Nb | 14.5–16.0 | 130–131 | 61.9–68.3 | ~96–102 | 0.163–0.164 | 15.6–17.9 | 60 |
+| Ti-13Nb-13Zr | 11.1–11.8 | 114–133 | 58–59.6 | ~79–104 | 0.168–0.184 | 22.3–25.0 | 100 |
+| Ti-12Mo-6Zr-2Fe | 9.16–13.1 | 130–157 | 80.1–83.7 | ~85–117 | 0.180–0.181 | 13.9–15.2 | 50 |
 
 </div>
 
-<p style="text-align:center; font-size:0.9em; color:gray;">
-  Table: Mechanical, physical, and economic properties of the
-  six candidate materials obtained from Ansys Granta EduPack.
-  Fatigue strengths at 10<sup>5</sup> cycles were estimated
-  from the corresponding fatigue strength model curves.
-</p>
+<span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center;">
+  Table 1: Candidate Material Property Comparison
+</span>
+
+<br>
+
+Fatigue strengths at $10^5$ cycles were estimated from 
+the corresponding fatigue strength model curves. 
+Machinability speeds were obtained directly from the 
+processing properties of each material in Granta.
+
+<br>
+
+**<u>Density Comparison</u>**
+
+Although the titanium alloys generally exhibited superior 
+mechanical properties, the aluminum alloys possessed 
+significantly lower densities. Selecting an aluminum alloy 
+therefore provides an opportunity to reduce the overall 
+weight of the torque wrench.
+
+The weight of the redesigned wrench will depend on both 
+material density and the optimized geometry:
+
+$$
+V=Lbh
+\quad \Longrightarrow \quad
+\boxed{W=\rho Lbh}
+$$
+
+where $\rho$ represents the material weight density in 
+lb/in³.
+
+<br>
+
+**<u>Material Cost Comparison</u>**
+
+The aluminum alloys were also substantially less expensive 
+than the titanium alloys. In addition to their lower 
+price per pound, their lower densities further reduce 
+the potential material cost of the wrench.
+
+$$
+C_{\text{material}}=C_mW
+\quad \Longrightarrow \quad
+\boxed{C_{\text{material}}=C_m\rho Lbh}
+$$
+
+where $C_m$ represents the material price per pound.
+
+<br>
+
+**<u>Machinability Comparison</u>**
+
+Machinability speed, expressed in surface feet per minute 
+(sfm), was also considered when comparing the manufacturing 
+properties of the candidate materials.
+
+For relative comparison within this group of materials, 
+the following approximate classifications were used:
+
+- Poor: Below 100 sfm
+- Moderate: 100–200 sfm
+- Good: 200–300 sfm
+- Very good: Above 300 sfm
+
+These classifications are intended for relative comparison 
+rather than universal machining standards, as recommended 
+cutting speeds depend on tooling, machining operations, 
+and cutting conditions.
+
+The aluminum alloys exhibited considerably higher 
+machinability speeds than the titanium alloys, indicating 
+the potential for shorter machining times and lower 
+manufacturing costs under comparable machining conditions.
+
+<br>
 
 #### Final Material Selection
 
-Although the titanium alloys demonstrated superior overall mechanical performance, their higher densities and material costs make them less economically attractive for this application. In particular, Ti-12Mo-6Zr-2Fe exhibited an excellent combination of high yield strength, fracture toughness, fatigue resistance, and relatively low Young's modulus.
+After comparing the mechanical, physical, economic, 
+and manufacturing properties of the six candidate materials, 
+I selected Aluminum 7475-T7351 for further design optimization.
 
-However, the aluminum alloys provide substantial advantages in terms of weight and cost. Among the aluminum candidates, 7055-T7751 demonstrated the highest yield and fatigue strengths, while 7475-T7351 exhibited significantly greater fracture toughness.
+Although Aluminum 7055-T7751 exhibited greater yield 
+strength and Aluminum 7010-T7451 exhibited a higher 
+machinability speed, Aluminum 7475-T7351 provided 
+substantially greater fracture toughness than both 
+aluminum alternatives.
 
-Since fracture resistance was one of the primary limitations of the original M42 steel design, and considering the importance of minimizing weight and material cost, **Aluminum 7475-T7351** was selected as the initial material for further geometric optimization.
+This was particularly important because insufficient 
+fracture resistance was one of the primary limitations 
+identified in the baseline design.
 
-Its relatively low Young's modulus promotes elastic deflection, while its high fracture toughness provides improved resistance to crack growth. Furthermore, its low density and material price make it an economically attractive alternative to the original steel design.
+Furthermore, Aluminum 7475-T7351 possessed the lowest 
+density among the six candidate materials, a relatively 
+low material cost, and favorable machinability.
 
-The selected material will subsequently be evaluated using MATLAB to determine appropriate wrench dimensions that satisfy all deflection and safety factor requirements. The resulting geometry will then be modeled in Fusion 360 and validated through finite element analysis in Ansys.
+The titanium alloys offered greater overall mechanical 
+strength and fracture resistance; however, their higher 
+densities, material costs, and lower machinability speeds 
+made them less attractive for the intended redesign.
+
+Aluminum 7475-T7351 was therefore selected as the most 
+promising balance between mechanical performance, weight, 
+cost, and manufacturability.
+
+The following conservative material properties will be 
+used for subsequent geometric optimization in MATLAB.
+
+<div class="material-table-container" markdown="1">
+
+| Material Property | Design Value |
+|:---|:---:|
+| Young's Modulus | 10.8 × 10⁶ psi |
+| Yield Strength | 50,000 psi |
+| Fracture Toughness | 42,200 psi√in |
+| Fatigue Strength at 10⁵ Cycles | 34,000 psi |
+| Density | 0.102 lb/in³ |
+| Material Price | $2.87/lb |
+| Machinability Speed | 250 sfm |
+
+</div>
+
+<span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center;">
+  Table 2: Aluminum 7475-T7351 Design Properties
+</span>
+
+<br>
+
+Conservative values were selected from the reported 
+material property ranges to avoid overestimating mechanical 
+performance or underestimating material weight and cost.
+
+The suitability of the selected material will be verified 
+through geometric optimization and subsequent finite 
+element analysis.
+
+<br>
+
+### Geometric Optimization Using MATLAB
+
+Following material selection, MATLAB will be used to 
+determine appropriate dimensions for the redesigned torque 
+wrench while satisfying the established mechanical design 
+requirements.
+
+The primary geometric design variables are:
+
+$$
+\boxed{L,\quad b,\quad h}
+$$
+
+The optimized geometry must satisfy the following 
+requirements at the rated torque:
+
+$$
+T=600\text{ in-lbf}
+$$
+
+$$
+\boxed{
+u\geq1\text{ in},
+\qquad
+X_o\geq2,
+\qquad
+X_K\geq2,
+\qquad
+X_S\geq1.5
+}
+$$
+
+While satisfying these requirements, the geometry will 
+be evaluated with respect to its overall weight and 
+material cost.
+
+<!-- Insert MATLAB optimization process here -->
+
+<!-- Insert optimized dimensions and analytical results here -->
+
+<br>
+
+### CAD Modeling Using Fusion 360
+
+Following geometric optimization, the resulting dimensions 
+will be used to develop a three-dimensional model of the 
+redesigned torque wrench in Fusion 360.
+
+<!-- Insert final CAD model here -->
+
+<br>
+
+### Finite Element Analysis Using ANSYS
+
+The redesigned torque wrench will subsequently be imported 
+into ANSYS to evaluate its deformation and stress 
+distribution under the rated loading conditions.
+
+The finite element results will be compared with the 
+analytical predictions obtained from MATLAB, with particular 
+attention given to stress concentrations near the square 
+drive that are not captured by the simplified cantilever 
+beam model.
+
+<!-- Insert ANSYS deformation results here -->
+
+<!-- Insert ANSYS stress results here -->
+
+<br>
+
+### Final Design Comparison
+
+The final design will be compared with the baseline design 
+in terms of elastic deflection, static safety factor, 
+fracture safety factor, fatigue safety factor, weight, 
+and material cost.
+
+<!-- Insert final baseline vs. personal design comparison here -->
 
