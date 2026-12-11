@@ -752,7 +752,7 @@ the corresponding fatigue strength model curves.
 Machinability speeds were obtained directly from the 
 processing properties of each material in Granta.    
 
-**<u>Density Comparison</u>**
+***Density Comparison***
 
 Although the titanium alloys generally exhibited superior 
 mechanical properties, the aluminum alloys possessed 
@@ -772,7 +772,7 @@ $$
 where $\rho$ represents the material weight density in 
 lb/in³.    
 
-**<u>Material Cost Comparison</u>**
+***Material Cost Comparison***
 
 The aluminum alloys were also substantially less expensive 
 than the titanium alloys. In addition to their lower 
@@ -787,7 +787,7 @@ $$
 
 where $C_m$ represents the material price per pound.    
 
-**<u>Machinability Comparison</u>**
+***Machinability Comparison***
 
 Machinability speed, expressed in surface feet per minute 
 (sfm), was also considered when comparing the manufacturing 
@@ -1011,7 +1011,7 @@ to the baseline design.
 
 #### Final Torque Wrench Design Using Fusion 360
 
-Using Aluminum 7475-T7351, 0.03-inch fillet was incorporated at the transition between the square drive and handle to reduce localized stress concentrations. Small fillets were also incorporated along the longitudinal edges of the handle.   
+Using Aluminum 7475-T7351, a 0.03-inch fillet was incorporated at the transition between the square drive and handle to reduce localized stress concentrations. Small fillets were also incorporated along the longitudinal edges of the handle.   
 
 **<u>CAD Model</u>**
 
@@ -1254,7 +1254,7 @@ $$
 \boxed{C = \$2.71}
 $$
 
-This cost represents the estimated raw material cost of the finished geometry and does not account for material waste, machining, labor, tooling, surface treatments, or assembly.
+This cost represents the estimated raw material cost of the finished geometry only.
 
 <br>
 
