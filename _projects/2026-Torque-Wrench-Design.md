@@ -865,9 +865,7 @@ The following conservative values were selected from the reported material prope
 
 <br>
 
-### Geometric Optimization Using MATLAB
-
-### Geometric Optimization Using MATLAB
+#### Geometric Optimization Using MATLAB
 
 Following material selection, the analytical MATLAB script 
 developed for the baseline design was reused with the 
@@ -950,7 +948,7 @@ and economic considerations.
 <pre id="matlab-design-output" style="padding: 20px; border-radius: 8px; overflow: auto;"></pre>
 
 <script>
-fetch("{{ '/assets/TorqueWrenchDesign_MAE3270.m' | relative_url }}")
+fetch("{{ '/assets/TorqueWrenchDesign_3270.m' | relative_url }}")
   .then(response => {
     if (!response.ok) throw new Error("File not found");
     return response.text();
