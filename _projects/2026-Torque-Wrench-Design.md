@@ -518,7 +518,7 @@ The initial material database was narrowed to metals and
 alloys due to their suitability for load-bearing mechanical 
 applications and their ability to withstand repeated loading.
 
-***Step 2 – Limit Selection</u>
+***Step 2 – Limit Selection***
 
 Additional restrictions were applied based on the 
 environmental and manufacturing requirements of the 
@@ -559,7 +559,7 @@ on a log-log chart. Materials above the line possess higher
 material performance indices, while materials entirely 
 below the line were eliminated during graphical screening.    
 
-*Stage 1 – Resistance to Yielding*
+*<u>Stage 1 – Resistance to Yielding</u>*
 
 $$
 M_1=\frac{\sigma_y}{E}
@@ -598,7 +598,7 @@ deformation before yielding.
 
 </div>   
 
-*Stage 2 – Resistance to Fracture*
+*<u>Stage 2 – Resistance to Fracture</u>*
 
 $$
 M_2=\frac{K_{IC}}{E}
@@ -638,7 +638,7 @@ to fracture in the presence of an existing crack.
 
 </div>   
 
-*Stage 3 – Resistance to Fatigue*
+*<u>Stage 3 – Resistance to Fatigue</u>*
 
 $$
 M_3=\frac{\sigma_f}{E}
