@@ -2,7 +2,7 @@
 layout: project
 title: Torque Wrench Design
 description: End of the class materials torque wrench design project for university fifth semester engineering course
-technologies: [MATLAB, Granta, Ansys, Fusion 360]
+technologies: [MATLAB, Granta, ANSYS, Fusion 360]
 image: /assets/images/torque_wrench2.png
 ---
 <script>
@@ -1010,23 +1010,11 @@ design requirements according to the analytical model
 while reducing both weight and material cost relative 
 to the baseline design.
 
-Unlike the baseline design, which failed to satisfy the 
-minimum deflection and fracture safety factor requirements, 
-the redesigned wrench provides sufficient elastic 
-deflection while maintaining adequate analytical safety 
-factors against yielding, fracture, and fatigue.
-
-The selected dimensions were therefore carried forward 
-into Fusion 360 for three-dimensional CAD modeling and 
-subsequent finite element analysis in ANSYS to evaluate 
-the effects of the actual geometry and localized stress 
-concentrations.
-
 <br>
 
 #### Final Torque Wrench Design
 
-Following material selection and geometric optimization in MATLAB, the final torque wrench design was modeled in Fusion 360 using Aluminum 7475. The optimized geometry was selected to satisfy the established analytical design requirements while reducing the overall weight and material cost of the wrench.
+Following material selection and geometric optimization in MATLAB, the final torque wrench design was modeled in Fusion 360 using Aluminum 7475.
 
 A 0.03-inch fillet was incorporated at the transition between the square drive and handle to reduce localized stress concentrations. Small fillets were also incorporated along the longitudinal edges of the handle.
 
@@ -1085,39 +1073,17 @@ The final design has the following geometric parameters:
   Table 3: Final Torque Wrench Geometry
 </span>
 
-The overall handle length is one inch greater than the effective handle length to accommodate the positioning of the square drive. The effective length is measured from the center of the square drive to the location of the applied force.
+The overall handle length is one inch greater than the effective handle length to accommodate the positioning of the square drive. The effective length is measured from the center of the square drive to the location of the applied force.    
 
-<br>
-
-<strong><u>Material Properties</u></strong>
-
-Aluminum 7475 was selected following material screening in Granta and geometric optimization in MATLAB. Its relatively low density, high strength, and favorable fracture toughness make it an attractive candidate for a lightweight torque wrench. Its lower elastic modulus relative to steel also allows for greater elastic deflection, which is desirable for a horizontally indicating torque wrench.
-
-<div class="material-table-container" markdown="1">
-
-| Material Property | Value |
-|---|---:|
-| Material | Aluminum 7475-T7351 |
-| Elastic Modulus, $E$ | 10.8 × 10⁶ psi |
-| Yield Strength | 50,000 psi |
-| Fracture Toughness | 42,200 psi√in |
-| Fatigue Strength at 10⁵ Cycles | 34,000 psi |
-| Density, $\rho$ | 0.102 lb/in³ |
-| Material Price | \$2.87/lb |
-
-</div>
-
-<span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center; margin-bottom: 20px;">
-  Table 4: Final Design Material Properties
-</span>
+Seen from above, the material properties of Aluminum 7475-T7351 from Table 2 were used above.
 
 <br>
 
 #### Finite Element Analysis of Final Design
 
-The optimized CAD model was imported into ANSYS to evaluate its structural response under the rated torque of 600 in-lbf. Unlike the simplified analytical cantilever beam model, the finite element model accounts for the three-dimensional geometry of the square drive, handle, and filleted transitions.
+The optimized CAD model was imported into ANSYS to evaluate its structural response under the rated torque of 600 in-lbf. 
 
-<strong><u>Loads and Boundary Conditions</u></strong>
+**<u>Loads and Boundary Conditions</u>**
 
 A displacement boundary condition was applied to the square drive to constrain translation in all three coordinate directions, representing the restraint provided by the fastener and socket during operation.
 
@@ -1159,7 +1125,7 @@ $$
 
 <br>
 
-<strong><u>FEM Normal Stress Results</u></strong>
+**<u>FEM Normal Stress Results</u>**
 
 The longitudinal normal stress was evaluated in the global Z-direction, corresponding to the longitudinal axis of the torque wrench in ANSYS.
 
@@ -1222,7 +1188,7 @@ The FEM result exceeds the minimum required deflection of 1 inch, satisfying the
 
 <br>
 
-<strong><u>Comparison of Analytical and FEM Results</u></strong>
+**<u>Comparison of Analytical and FEM Results</u>**
 
 <div class="material-table-container" markdown="1">
 
@@ -1234,36 +1200,43 @@ The FEM result exceeds the minimum required deflection of 1 inch, satisfying the
 </div>
 
 <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center; margin-bottom: 20px;">
-  Table 5: Analytical and FEM Results Comparison
+  Table 4: Analytical and FEM Results Comparison
 </span>
 
-The analytical maximum normal stress was determined using the nominal bending stress equation derived previously.
+The analytical and FEM results were compared using the same percent difference equation used for the baseline design.
 
 $$
-\sigma_{\max} = \frac{6T}{bh^2}
-= \frac{6(600)}{(0.8)(0.5)^2}
+\%\text{ Difference} =
+\frac{|x_{\text{FEM}}-x_{\text{analytical}}|}
+{\frac{x_{\text{FEM}}+x_{\text{analytical}}}{2}}
+\times 100
 $$
 
-$$
-\boxed{\sigma_{\max} = 18,000 \text{ psi}}
-$$
-
-The analytical deflection was similarly determined using the optimized geometric parameters and material properties.
+<strong><u>Deflection Comparison</u></strong>
 
 $$
-u = \frac{4TL^2}{Ebh^3}
-= \frac{4(600)(22)^2}{(10.8 \times 10^6)(0.8)(0.5)^3}
+\%\text{ Difference} =
+\frac{|1.2712-1.076|}
+{\frac{1.2712+1.076}{2}}
+\times 100
+= \boxed{16.63\%}
 $$
 
+The difference in deflection can be attributed to the simplified geometry and boundary conditions of the analytical cantilever beam model, which neglects the additional flexibility associated with the square drive and its connection to the handle. Nevertheless, both models satisfy the minimum deflection requirement of 1 inch.
+
+<strong><u>Normal Stress Comparison</u></strong>
+
 $$
-\boxed{u = 1.076 \text{ in}}
+\%\text{ Difference} =
+\frac{|84003-18000|}
+{\frac{84003+18000}{2}}
+\times 100
+= \boxed{129.41\%}
 $$
 
-The FEM deflection is approximately 18.2% greater than the analytical prediction. This difference can be attributed to the simplified boundary conditions and uniform cross-sectional geometry assumed in the analytical model, which neglect the additional compliance associated with the square drive and its connection to the handle.
+The significant difference in maximum normal stress is primarily due to localized stress concentrations near the square drive that are not accounted for in the analytical model. Although I incorporated a 0.03-inch fillet to reduce these stress concentrations, localized stresses are still present near the transition between the square drive, fillet, and handle.
 
-The FEM maximum normal stress is approximately 4.67 times greater than the nominal analytical bending stress. This difference is primarily associated with localized stress concentrations near the square drive that are not accounted for in the simplified cantilever beam model. The displacement constraints and interfaces between bodies may also influence the magnitude of the peak stress.
-
-Although the optimized design satisfies the analytical design requirements and the FEM deflection requirement, the localized FEM stresses exceed the selected material's yield strength, indicating that further refinement and validation of the square drive geometry would be necessary before manufacturing. Additional mesh refinement, evaluation of von Mises stress, and investigation of the boundary conditions would help determine the significance of these localized stresses.
+Increasing the fillet radius could potentially reduce these stress concentrations by creating a smoother geometric transition. However, the radius is limited by the width of the handle, as a larger fillet could extend beyond its edges. Further geometric refinement and FEM analysis would therefore be necessary to reduce these localized stresses and improve the structural reliability of the design.
 
 <br>
 
@@ -1313,14 +1286,14 @@ This cost represents the estimated raw material cost of the finished geometry an
 |---|---|
 | Recyclability | Recyclable |
 | Machinability | Good (250 sfm) |
-| Fresh Water Corrosion Resistance | Acceptable or better |
+| Fresh Water Corrosion Resistance | Excellent |
 | Total Weight | 0.945 lb |
 | Estimated Material Cost | \$2.71 |
 
 </div>
 
 <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center; margin-bottom: 20px;">
-  Table 6: Environmental and Economic Properties
+  Table 5: Environmental and Economic Properties
 </span>
 
 Aluminum 7475 satisfies the environmental and manufacturing screening criteria established during material selection in Granta. Its recyclability allows the material to be recovered at the end of the product's service life, while its machinability makes conventional manufacturing methods feasible. Its corrosion resistance is also beneficial for maintaining the durability of the wrench when exposed to moisture during use.
