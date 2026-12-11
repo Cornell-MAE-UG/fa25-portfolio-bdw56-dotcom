@@ -410,7 +410,7 @@ finite element analysis in ANSYS.
 
 <br>
 
-### Material Selection
+#### Material Selection
 
 The first step in improving the baseline design was 
 identifying a material that provides an appropriate balance 
@@ -423,7 +423,7 @@ I progressively narrowed the available materials through
 tree selection, property restrictions, and graphical 
 material selection.
 
-#### Material Performance Indices
+**<u> Material Performance Indices</u>**
 
 The torque wrench must undergo sufficient elastic deflection 
 while maintaining adequate resistance to yielding, fracture, 
@@ -502,11 +502,9 @@ M_2=\frac{K_{IC}}{E},
 \qquad
 M_3=\frac{\sigma_f}{E}
 }
-$$
+$$   
 
-<br>
-
-#### Granta Material Screening Process
+**<u>Granta Material Screening Process</u>**
 
 Using the established material performance indices and 
 additional design requirements, I conducted a three-step 
@@ -514,13 +512,13 @@ material screening process in Granta EduPack. Each step
 progressively narrowed the material database to identify 
 the most promising candidates for the redesigned torque wrench.
 
-**<u>Step 1 – Tree Selection</u>**
+***Step 1 – Tree Selection***
 
 The initial material database was narrowed to metals and 
 alloys due to their suitability for load-bearing mechanical 
 applications and their ability to withstand repeated loading.
 
-**<u>Step 2 – Limit Selection</u>**
+***Step 2 – Limit Selection</u>
 
 Additional restrictions were applied based on the 
 environmental and manufacturing requirements of the 
@@ -534,7 +532,7 @@ These restrictions eliminated materials that were unsuitable
 for the intended application before evaluating their 
 mechanical performance.
 
-**<u>Step 3 – Graphical Selection</u>**
+***Step 3 – Graphical Selection***
 
 Following the tree and limit selection stages, the remaining 
 materials were evaluated graphically using the three 
@@ -559,11 +557,9 @@ $$
 This produces a straight selection line with a slope of 1 
 on a log-log chart. Materials above the line possess higher 
 material performance indices, while materials entirely 
-below the line were eliminated during graphical screening.
+below the line were eliminated during graphical screening.    
 
-<br>
-
-**Stage 1 – Resistance to Yielding**
+*Stage 1 – Resistance to Yielding*
 
 $$
 M_1=\frac{\sigma_y}{E}
@@ -600,11 +596,9 @@ deformation before yielding.
     </span>
   </div>
 
-</div>
+</div>   
 
-<br>
-
-**Stage 2 – Resistance to Fracture**
+*Stage 2 – Resistance to Fracture*
 
 $$
 M_2=\frac{K_{IC}}{E}
@@ -642,11 +636,9 @@ to fracture in the presence of an existing crack.
     </span>
   </div>
 
-</div>
+</div>   
 
-<br>
-
-**Stage 3 – Resistance to Fatigue**
+*Stage 3 – Resistance to Fatigue*
 
 $$
 M_3=\frac{\sigma_f}{E}
@@ -699,11 +691,9 @@ These selection lines served as preliminary screening
 criteria rather than strict mechanical design constraints. 
 Materials whose property ranges intersected the selection 
 lines remained eligible for further investigation, with 
-final verification performed during geometric optimization.
+final verification performed during geometric optimization.    
 
-<br>
-
-#### Candidate Material Comparison
+**<u>Candidate Material Comparison</u>**
 
 The six candidate materials consisted of three aluminum 
 alloys and three titanium alloys. Their mechanical, physical, 
@@ -764,16 +754,12 @@ Granta for further comparison.
 
 <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center;">
   Table 1: Candidate Material Property Comparison
-</span>
-
-<br>
+</span>   
 
 Fatigue strengths at $10^5$ cycles were estimated from 
 the corresponding fatigue strength model curves. 
 Machinability speeds were obtained directly from the 
-processing properties of each material in Granta.
-
-<br>
+processing properties of each material in Granta.    
 
 **<u>Density Comparison</u>**
 
@@ -793,9 +779,7 @@ V=Lbh
 $$
 
 where $\rho$ represents the material weight density in 
-lb/in³.
-
-<br>
+lb/in³.    
 
 **<u>Material Cost Comparison</u>**
 
@@ -810,9 +794,7 @@ C_{\text{material}}=C_mW
 \boxed{C_{\text{material}}=C_m\rho Lbh}
 $$
 
-where $C_m$ represents the material price per pound.
-
-<br>
+where $C_m$ represents the material price per pound.    
 
 **<u>Machinability Comparison</u>**
 
@@ -836,11 +818,9 @@ and cutting conditions.
 The aluminum alloys exhibited considerably higher 
 machinability speeds than the titanium alloys, indicating 
 the potential for shorter machining times and lower 
-manufacturing costs under comparable machining conditions.
+manufacturing costs under comparable machining conditions.    
 
-<br>
-
-#### Final Material Selection
+**<u>Final Material Selection</u>**
 
 After comparing the mechanical, physical, economic, 
 and manufacturing properties of the six candidate materials, 
@@ -887,7 +867,7 @@ The following conservative values were selected from the reported material prope
 
 <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center;">
   Table 2: Aluminum 7475-T7351 Design Properties
-</span>
+</span>   
 
 <br>
 
