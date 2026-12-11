@@ -1075,7 +1075,7 @@ The final design has the following geometric parameters:
 
 The overall handle length is one inch greater than the effective handle length to accommodate the positioning of the square drive. The effective length is measured from the center of the square drive to the location of the applied force.    
 
-Seen from above, the material properties of Aluminum 7475-T7351 from Table 2 were used above.
+Seen from above, the material properties of Aluminum 7475-T7351 in Table 2 were used.
 
 <br>
 
@@ -1123,8 +1123,6 @@ $$
 
 </div>
 
-<br>
-
 **<u>FEM Normal Stress Results</u>**
 
 The longitudinal normal stress was evaluated in the global Z-direction, corresponding to the longitudinal axis of the torque wrench in ANSYS.
@@ -1163,9 +1161,7 @@ $$
 
 The maximum normal stresses occur near the square drive, where the geometric transitions and applied displacement constraints contribute to localized stress concentrations.
 
-<br>
-
-<strong><u>FEM Deflection Results</u></strong>
+**<u>FEM Deflection Results</u>**
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
 
@@ -1186,8 +1182,6 @@ $$
 
 The FEM result exceeds the minimum required deflection of 1 inch, satisfying the established deflection requirement.
 
-<br>
-
 **<u>Comparison of Analytical and FEM Results</u>**
 
 <div class="material-table-container" markdown="1">
@@ -1201,18 +1195,9 @@ The FEM result exceeds the minimum required deflection of 1 inch, satisfying the
 
 <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center; margin-bottom: 20px;">
   Table 4: Analytical and FEM Results Comparison
-</span>
+</span>   
 
-The analytical and FEM results were compared using the same percent difference equation used for the baseline design.
-
-$$
-\%\text{ Difference} =
-\frac{|x_{\text{FEM}}-x_{\text{analytical}}|}
-{\frac{x_{\text{FEM}}+x_{\text{analytical}}}{2}}
-\times 100
-$$
-
-<strong><u>Deflection Comparison</u></strong>
+***Deflection Comparison***
 
 $$
 \%\text{ Difference} =
@@ -1224,7 +1209,7 @@ $$
 
 The difference in deflection can be attributed to the simplified geometry and boundary conditions of the analytical cantilever beam model, which neglects the additional flexibility associated with the square drive and its connection to the handle. Nevertheless, both models satisfy the minimum deflection requirement of 1 inch.
 
-<strong><u>Normal Stress Comparison</u></strong>
+***Normal Stress Comparison***
 
 $$
 \%\text{ Difference} =
@@ -1236,13 +1221,13 @@ $$
 
 The significant difference in maximum normal stress is primarily due to localized stress concentrations near the square drive that are not accounted for in the analytical model. Although I incorporated a 0.03-inch fillet to reduce these stress concentrations, localized stresses are still present near the transition between the square drive, fillet, and handle.
 
-Increasing the fillet radius could potentially reduce these stress concentrations by creating a smoother geometric transition. However, the radius is limited by the width of the handle, as a larger fillet could extend beyond its edges. Further geometric refinement and FEM analysis would therefore be necessary to reduce these localized stresses and improve the structural reliability of the design.
+Increasing the fillet radius could potentially reduce these stress concentrations by creating a smoother geometric transition. However, the radius is limited by the width of the handle, as a larger fillet could extend beyond its edges. Further geometric refinement and FEM analysis would therefore be necessary to reduce these localized stresses and improve the design.
 
 <br>
 
 #### Environmental and Economic Considerations
 
-<strong><u>Weight and Material Cost</u></strong>
+**<u>Weight and Material Cost</u>**
 
 Rather than approximating the volume of the torque wrench as a rectangular beam, the total volume of the final CAD model was obtained directly from the physical properties in Fusion 360. This accounts for the complete geometry of the handle, square drive, and fillets.
 
@@ -1250,7 +1235,7 @@ $$
 \boxed{V = 9.263 \text{ in}^3}
 $$
 
-Using the density of Aluminum 7475 obtained from Granta, the total weight was calculated as follows:
+Using the density of Aluminum 7475 obtained from Granta, the total weight was calculated as follows (note that this value is similar to the derived MATLAB weight):
 
 $$
 W = \rho V
@@ -1262,7 +1247,7 @@ $$
 \boxed{W = 0.945 \text{ lb}}
 $$
 
-Using the estimated material price of \$2.87 per pound, the total material cost was calculated as follows:
+Using the estimated material price of \$2.87 per pound, the total material cost of raw material was calculated as follows (note that this value is similar to the derived MATLAB cost):
 
 $$
 C = W C_{\text{material}}
@@ -1278,7 +1263,7 @@ This cost represents the estimated raw material cost of the finished geometry an
 
 <br>
 
-<strong><u>Recyclability, Machinability, and Corrosion Resistance</u></strong>
+**<u>Recyclability, Machinability, and Corrosion Resistance</u>**
 
 <div class="material-table-container" markdown="1">
 
