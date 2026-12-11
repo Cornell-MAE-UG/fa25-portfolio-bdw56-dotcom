@@ -1,0 +1,17 @@
+Material: Aluminum 7475-T7351
+
+---Stress and Deflection Analysis---
+load point deflection = 1.076 in
+max normal stress = 18.00 ksi
+
+---Safety Factor Results---
+safety factor for strength = 2.8
+safety factor for crack growth = 5.90
+safety factor for fatigue = 1.89
+
+---Environmental and Economic Factors---
+weight = 0.90 lb
+material cost = $2.58
+Recyclable, yes
+Resistance to fresh water corrosion, excellent
+machinability rating, good (250 sfm)

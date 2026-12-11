@@ -867,10 +867,12 @@ The following conservative values were selected from the reported material prope
 
 ### Geometric Optimization Using MATLAB
 
-Following material selection, MATLAB will be used to 
-determine appropriate dimensions for the redesigned torque 
-wrench while satisfying the established mechanical design 
-requirements.
+### Geometric Optimization Using MATLAB
+
+Following material selection, the analytical MATLAB script 
+developed for the baseline design was reused with the 
+material properties of Aluminum 7475-T7351 to determine 
+appropriate dimensions for the redesigned torque wrench.
 
 The primary geometric design variables are:
 
@@ -878,7 +880,7 @@ $$
 \boxed{L,\quad b,\quad h}
 $$
 
-The optimized geometry must satisfy the following 
+The redesigned geometry must satisfy the following 
 requirements at the rated torque:
 
 $$
@@ -897,13 +899,130 @@ X_S\geq1.5
 }
 $$
 
-While satisfying these requirements, the geometry will 
-be evaluated with respect to its overall weight and 
+While satisfying these requirements, the geometry was 
+also evaluated with respect to its overall weight and 
 material cost.
 
-<!-- Insert MATLAB optimization process here -->
+**<u>Geometric Design Iterations</u>**
 
-<!-- Insert optimized dimensions and analytical results here -->
+Several combinations of length, width, and thickness 
+were evaluated using MATLAB to identify a geometry that 
+satisfies the established design requirements while 
+maintaining reasonable safety margins.
+
+Increasing the length of the wrench increases its load 
+point deflection without increasing the maximum nominal 
+bending stress at a constant applied torque. Increasing 
+the cross-sectional dimensions, however, reduces both 
+the maximum bending stress and load point deflection.
+
+These relationships introduce a geometric design trade-off 
+between elastic deflection, mechanical safety factors, 
+weight, and material cost.
+
+Following several analytical design iterations, the 
+following dimensions were selected:
+
+$$
+\boxed{
+L=22\text{ in},
+\qquad
+h=0.50\text{ in},
+\qquad
+b=0.80\text{ in}
+}
+$$
+
+**<u>MATLAB Evaluation</u>**
+
+The same MATLAB script used to evaluate the baseline design 
+was implemented with the updated material properties and 
+geometric dimensions to evaluate the redesigned wrench's 
+mechanical performance, safety factors, and environmental 
+and economic considerations.
+
+**------INPUT------**
+<pre style="max-height: 450px; overflow: auto; border-radius: 8px;"><code id="matlab-design-code" class="language-matlab"></code></pre>
+
+**To download the MATLAB script:** <a href="{{ '/assets/TorqueWrenchDesign_MAE3270.m' | relative_url }}" download>Click Here</a>
+
+**------OUTPUT------**
+<pre id="matlab-design-output" style="padding: 20px; border-radius: 8px; overflow: auto;"></pre>
+
+<script>
+fetch("{{ '/assets/TorqueWrenchDesign_MAE3270.m' | relative_url }}")
+  .then(response => {
+    if (!response.ok) throw new Error("File not found");
+    return response.text();
+  })
+  .then(data => {
+    const code = document.getElementById("matlab-design-code");
+    code.textContent = data;
+    if (window.hljs) hljs.highlightElement(code);
+  })
+  .catch(() => {
+    document.getElementById("matlab-design-code").textContent =
+      "MATLAB script could not be loaded.";
+  });
+
+fetch("{{ '/assets/TorqueWrenchDesign_Output.txt' | relative_url }}")
+  .then(response => {
+    if (!response.ok) throw new Error("File not found");
+    return response.text();
+  })
+  .then(data => {
+    document.getElementById("matlab-design-output").textContent = data;
+  })
+  .catch(() => {
+    document.getElementById("matlab-design-output").textContent =
+      "MATLAB output could not be loaded.";
+  });
+</script>
+
+As seen above, the maximum normal stress and load point 
+deflection obtained from the analytical calculations are:
+
+$$
+\boxed{\sigma_{\max}=18.00\ \text{ksi}}
+\qquad
+\boxed{u=1.076\ \text{in}}
+$$
+
+The corresponding mechanical safety factors are:
+
+$$
+\boxed{X_o=2.8}
+\qquad
+\boxed{X_K=5.90}
+\qquad
+\boxed{X_S=1.89}
+$$
+
+Furthermore, the estimated weight and material cost of 
+the redesigned wrench handle are:
+
+$$
+\boxed{W=0.90\ \text{lb}}
+\qquad
+\boxed{C_{\text{material}}=\$2.58}
+$$
+
+The redesigned geometry satisfies all four mechanical 
+design requirements according to the analytical model 
+while reducing both weight and material cost relative 
+to the baseline design.
+
+Unlike the baseline design, which failed to satisfy the 
+minimum deflection and fracture safety factor requirements, 
+the redesigned wrench provides sufficient elastic 
+deflection while maintaining adequate analytical safety 
+factors against yielding, fracture, and fatigue.
+
+The selected dimensions were therefore carried forward 
+into Fusion 360 for three-dimensional CAD modeling and 
+subsequent finite element analysis in ANSYS to evaluate 
+the effects of the actual geometry and localized stress 
+concentrations.
 
 <br>
 
