@@ -944,7 +944,7 @@ and economic considerations.
 **------INPUT------**
 <pre style="max-height: 450px; overflow: auto; border-radius: 8px;"><code id="matlab-design-code" class="language-matlab"></code></pre>
 
-**To download the MATLAB script:** <a href="{{ '/assets/TorqueWrenchDesign_MAE3270.m' | relative_url }}" download>Click Here</a>
+**To download the MATLAB script:** <a href="{{ '/assets/TorqueWrenchDesign_3270.m' | relative_url }}" download>Click Here</a>
 
 **------OUTPUT------**
 <pre id="matlab-design-output" style="padding: 20px; border-radius: 8px; overflow: auto;"></pre>
