@@ -830,7 +830,7 @@ This was particularly important because insufficient
 fracture resistance was one of the primary limitations 
 identified in the baseline design.
 
-Furthermore, **Aluminum 7475-T7351** possessed the lowest 
+Furthermore, Aluminum 7475-T7351 possessed the lowest 
 reported density range among the six candidate materials, 
 a relatively low material cost, and favorable machinability.
 
@@ -839,7 +839,7 @@ strength and fracture resistance; however, their higher
 densities, material costs, and lower machinability speeds 
 made them less attractive for the intended redesign.
 
-Aluminum 7475-T7351 was therefore selected as the most 
+**Aluminum 7475-T7351** was therefore selected as the most 
 promising balance between mechanical performance, weight, 
 cost, and manufacturability.
 
