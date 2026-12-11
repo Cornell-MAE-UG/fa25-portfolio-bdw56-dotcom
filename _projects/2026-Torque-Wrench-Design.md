@@ -869,8 +869,7 @@ Aluminum 7475-T7351 was therefore selected as the most
 promising balance between mechanical performance, weight, 
 cost, and manufacturability.
 
-The following conservative material properties will be 
-used for subsequent geometric optimization in MATLAB.
+The following conservative values were selected from the reported material property ranges to avoid overestimating mechanical performance or underestimating material weight and cost.
 
 <div class="material-table-container" markdown="1">
 
@@ -882,23 +881,13 @@ used for subsequent geometric optimization in MATLAB.
 | Fatigue Strength at 10⁵ Cycles | 34,000 psi |
 | Density | 0.102 lb/in³ |
 | Material Price | $2.87/lb |
-| Machinability Speed | 250 sfm |
+| Machinability Speed | Good (250 sfm) |
 
 </div>
 
 <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2; text-align: center;">
   Table 2: Aluminum 7475-T7351 Design Properties
 </span>
-
-<br>
-
-Conservative values were selected from the reported 
-material property ranges to avoid overestimating mechanical 
-performance or underestimating material weight and cost.
-
-The suitability of the selected material will be verified 
-through geometric optimization and subsequent finite 
-element analysis.
 
 <br>
 
