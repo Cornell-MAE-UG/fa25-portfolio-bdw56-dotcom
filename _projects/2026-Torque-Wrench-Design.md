@@ -394,9 +394,6 @@ to reduce the maximum local stress.
 
 <br>
 
-
-<br>
-
 ## Personal Design
 
 After evaluating the baseline torque wrench, I sought to 
