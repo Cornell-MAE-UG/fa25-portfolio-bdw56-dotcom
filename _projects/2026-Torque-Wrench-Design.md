@@ -1024,40 +1024,248 @@ concentrations.
 
 <br>
 
-### CAD Modeling Using Fusion 360
+### Final Torque Wrench Design
 
-Following geometric optimization, the resulting dimensions 
-will be used to develop a three-dimensional model of the 
-redesigned torque wrench in Fusion 360.
+Following material selection and geometric optimization in MATLAB, the final torque wrench design was modeled in Fusion 360 using Aluminum 7475. The optimized geometry was selected to satisfy the established analytical design requirements while reducing the overall weight and material cost of the wrench.
 
-<!-- Insert final CAD model here -->
+A 0.03-inch fillet was incorporated at the transition between the square drive and handle to reduce localized stress concentrations. Small fillets were also incorporated along the longitudinal edges of the handle.
+
+<u>**CAD Model**</u>
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_CAD.png' | relative_url }}" width="90%">
+    <p><em>Figure: Final Torque Wrench CAD Model</em></p>
+</div>
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_CAD_zoomed.png' | relative_url }}" width="65%">
+    <p><em>Figure: Zoomed View of Square Drive and Fillet</em></p>
+</div>
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_CAD_dimensions.png' | relative_url }}" width="100%">
+    <p><em>Figure: Dimensioned Drawing of Final Torque Wrench Design (inches)</em></p>
+</div>
+
+The final design has the following geometric parameters:
+
+| Geometric Parameter | Value |
+|---|---:|
+| Effective Handle Length, $L$ | 22 in |
+| Overall Handle Length | 23 in |
+| Handle Height, $h$ | 0.50 in |
+| Handle Width, $b$ | 0.80 in |
+| Square Drive Size | 0.375 in |
+| Square Drive Height | 0.50 in |
+| Drive-to-Handle Fillet Radius | 0.03 in |
+
+The overall handle length is one inch greater than the effective handle length to accommodate the positioning of the square drive. The effective length is measured from the center of the square drive to the location of the applied force.
 
 <br>
 
-### Finite Element Analysis Using ANSYS
+<u>**Material Properties**</u>
 
-The redesigned torque wrench will subsequently be imported 
-into ANSYS to evaluate its deformation and stress 
-distribution under the rated loading conditions.
+Aluminum 7475 was selected following material screening in Granta and geometric optimization in MATLAB. Its relatively low density, high strength, and favorable fracture toughness make it an attractive candidate for a lightweight torque wrench. Its lower elastic modulus relative to steel also allows for greater elastic deflection, which is desirable for a horizontally indicating torque wrench.
 
-The finite element results will be compared with the 
-analytical predictions obtained from MATLAB, with particular 
-attention given to stress concentrations near the square 
-drive that are not captured by the simplified cantilever 
-beam model.
-
-<!-- Insert ANSYS deformation results here -->
-
-<!-- Insert ANSYS stress results here -->
+| Material Property | Value |
+|---|---:|
+| Material | Aluminum 7475 |
+| Elastic Modulus, $E$ | 10.8 × 10⁶ psi |
+| Density, $\rho$ | 0.102 lb/in³ |
+| Material Price | $2.87/lb |
 
 <br>
 
-### Final Design Comparison
+### Finite Element Analysis of Final Design
 
-The final design will be compared with the baseline design 
-in terms of elastic deflection, static safety factor, 
-fracture safety factor, fatigue safety factor, weight, 
-and material cost.
+The optimized CAD model was imported into ANSYS to evaluate its structural response under the rated torque of 600 in-lbf. Unlike the simplified analytical cantilever beam model, the finite element model accounts for the three-dimensional geometry of the square drive, handle, and filleted transitions.
 
-<!-- Insert final baseline vs. personal design comparison here -->
+<u>**Loads and Boundary Conditions**</u>
 
+A displacement boundary condition was applied to the square drive to constrain translation in all three coordinate directions, representing the restraint provided by the fastener and socket during operation.
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_design_displacement.png' | relative_url }}" width="90%">
+    <p><em>Figure: Final Design Displacement Boundary Condition</em></p>
+</div>
+
+A force was applied to the end face of the handle in the positive global X-direction, perpendicular to the longitudinal axis of the wrench. The applied force was determined using the rated torque and effective handle length.
+
+$$
+T = PL
+\quad \Longrightarrow \quad
+P = \frac{T}{L}
+$$
+
+$$
+P = \frac{600}{22}
+\quad \Longrightarrow \quad
+\boxed{P = 27.273 \text{ lbf}}
+$$
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_design_force.png' | relative_url }}" width="90%">
+    <p><em>Figure: Final Design Applied Force</em></p>
+</div>
+
+<br>
+
+<u>**FEM Normal Stress Results**</u>
+
+The longitudinal normal stress was evaluated in the global Z-direction, corresponding to the longitudinal axis of the torque wrench in ANSYS.
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_design_stress.png' | relative_url }}" width="90%">
+    <p><em>Figure: Final Design Longitudinal Normal Stress Distribution</em></p>
+</div>
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_design_zoomedstress.png' | relative_url }}" width="90%">
+    <p><em>Figure: Zoomed View of Normal Stress Concentrations Near Square Drive</em></p>
+</div>
+
+The maximum tensile and compressive longitudinal normal stresses obtained from ANSYS were:
+
+$$
+\boxed{\sigma_{\max,\text{FEM}} = 84,003 \text{ psi}}
+$$
+
+$$
+\boxed{\sigma_{\min,\text{FEM}} = -80,627 \text{ psi}}
+$$
+
+The maximum normal stresses occur near the square drive, where the geometric transitions and applied displacement constraints contribute to localized stress concentrations.
+
+<br>
+
+<u>**FEM Deflection Results**</u>
+
+<div align="center">
+    <img src="{{ '/assets/images/torque_wrench_design_deflection.png' | relative_url }}" width="90%">
+    <p><em>Figure: Final Design Total Deformation</em></p>
+</div>
+
+The maximum total deformation occurs at the free end of the torque wrench, as expected from the analytical cantilever beam model.
+
+$$
+\boxed{u_{\max,\text{FEM}} = 1.2712 \text{ in}}
+$$
+
+The FEM result exceeds the minimum required deflection of 1 inch, satisfying the established deflection requirement.
+
+<br>
+
+<u>**Comparison of Analytical and FEM Results**</u>
+
+| Parameter | Analytical Model | FEM Model |
+|---|---:|---:|
+| Maximum Normal Stress (psi) | 18,000 | 84,003 |
+| Maximum Deflection (in) | 1.076 | 1.2712 |
+
+The analytical maximum normal stress was determined using the nominal bending stress equation derived previously.
+
+$$
+\sigma_{\max} = \frac{6T}{bh^2}
+= \frac{6(600)}{(0.8)(0.5)^2}
+$$
+
+$$
+\boxed{\sigma_{\max} = 18,000 \text{ psi}}
+$$
+
+The analytical deflection was similarly determined using the optimized geometric parameters and material properties.
+
+$$
+u = \frac{4TL^2}{Ebh^3}
+= \frac{4(600)(22)^2}{(10.8 \times 10^6)(0.8)(0.5)^3}
+$$
+
+$$
+\boxed{u = 1.076 \text{ in}}
+$$
+
+The FEM deflection is approximately 18.2% greater than the analytical prediction. This difference can be attributed to the simplified boundary conditions and uniform cross-sectional geometry assumed in the analytical model, which neglect the additional compliance associated with the square drive and its connection to the handle.
+
+The FEM maximum normal stress is approximately 4.67 times greater than the nominal analytical bending stress. This difference is primarily associated with localized stress concentrations near the square drive that are not accounted for in the simplified cantilever beam model. The displacement constraints and interfaces between bodies may also influence the magnitude of the peak stress.
+
+Although the optimized design satisfies the analytical design requirements and the FEM deflection requirement, the localized FEM stresses indicate that further refinement and validation of the square drive geometry would be necessary before manufacturing. Additional mesh refinement and evaluation of equivalent stress would help determine whether the local stresses are acceptable.
+
+<br>
+
+### Environmental and Economic Considerations
+
+<u>**Weight and Material Cost**</u>
+
+Rather than approximating the volume of the torque wrench as a rectangular beam, the total volume of the final CAD model was obtained directly from the physical properties in Fusion 360. This accounts for the complete geometry of the handle, square drive, and fillets.
+
+$$
+\boxed{V = 9.263 \text{ in}^3}
+$$
+
+Using the density of Aluminum 7475 obtained from Granta, the total weight was calculated as follows:
+
+$$
+W = \rho V
+\quad \Longrightarrow \quad
+W = (0.102)(9.263)
+$$
+
+$$
+\boxed{W = 0.945 \text{ lb}}
+$$
+
+Using the estimated material price of $2.87 per pound, the total material cost was calculated as follows:
+
+$$
+C = W C_{\text{material}}
+\quad \Longrightarrow \quad
+C = (0.944826)(2.87)
+$$
+
+$$
+\boxed{C = \$2.71}
+$$
+
+This cost represents the estimated raw material cost of the finished geometry and does not account for material waste, machining, labor, tooling, surface treatments, or assembly.
+
+<br>
+
+<u>**Recyclability, Machinability, and Corrosion Resistance**</u>
+
+| Property | Final Design |
+|---|---|
+| Recyclability | Recyclable |
+| Machinability | Average or better |
+| Fresh Water Corrosion Resistance | Acceptable or better |
+| Total Weight | 0.945 lb |
+| Estimated Material Cost | $2.71 |
+
+Aluminum 7475 satisfies the environmental and manufacturing screening criteria established during material selection in Granta. Its recyclability allows the material to be recovered at the end of the product's service life, while its machinability makes conventional manufacturing methods feasible. Its corrosion resistance is also beneficial for maintaining the durability of the wrench when exposed to moisture during use.
+
+Additional surface treatments could be considered to improve corrosion resistance and wear resistance, particularly around the square drive.
+
+<br>
+
+### Reflection
+
+<u>**1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?**</u>
+
+Beyond the factors considered in this project, I would evaluate the environmental impact of material extraction, manufacturing energy consumption, material waste, and the overall service life of the torque wrench. From an economic standpoint, I would consider machining costs, labor, tooling, production volume, and market competitiveness. I would also prioritize user safety through ergonomic handle design, reliable torque indication, and protection against unexpected failure. Surface finish, grip comfort, and overall appearance would also influence the marketability of the product.
+
+<br>
+
+<u>**2. What additional information, knowledge, and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?**</u>
+
+I would need to develop a greater understanding of manufacturing processes, machining tolerances, heat treatments, and surface finishing techniques. Additionally, I would need to investigate the industry standards governing torque wrench accuracy, calibration, and safety. Further knowledge of fatigue testing, contact mechanics, and experimental validation would allow me to better evaluate the reliability of the square drive and handle. A more detailed understanding of manufacturing economics would also be necessary to accurately estimate the total production cost.
+
+<br>
+
+<u>**3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**</u>
+
+I would seek guidance from experienced engineers, machinists, material suppliers, and other professionals with relevant industry experience. I would also consult engineering handbooks, peer-reviewed publications, manufacturer specifications, and industry standards published by organizations such as ASTM, ASME, and ISO. Additionally, I would pursue hands-on experience through prototyping, machining, and experimental testing to develop a better understanding of the relationship between theoretical engineering principles and practical manufacturing limitations.
+
+<br>
+
+<u>**4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**</u>
+
+Lifelong learning is essential for engineers because technologies, materials, manufacturing processes, and industry standards are constantly evolving. This project demonstrated that even a seemingly simple mechanical component requires knowledge across multiple areas of engineering to develop a reliable and commercially viable product. Throughout my career, I envision myself continuously developing my technical skills by pursuing personal engineering projects, learning from experienced professionals, exploring new technologies, and seeking opportunities to apply my knowledge to unfamiliar problems. I believe that maintaining curiosity and a willingness to learn will be essential to my development as an engineer.
