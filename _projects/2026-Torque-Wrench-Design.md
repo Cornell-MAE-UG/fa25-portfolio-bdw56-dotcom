@@ -1012,13 +1012,11 @@ to the baseline design.
 
 <br>
 
-#### Final Torque Wrench Design
+#### Final Torque Wrench Design Using Fusion 360
 
-Following material selection and geometric optimization in MATLAB, the final torque wrench design was modeled in Fusion 360 using Aluminum 7475.
+Using Aluminum 7475-T7351, 0.03-inch fillet was incorporated at the transition between the square drive and handle to reduce localized stress concentrations. Small fillets were also incorporated along the longitudinal edges of the handle.   
 
-A 0.03-inch fillet was incorporated at the transition between the square drive and handle to reduce localized stress concentrations. Small fillets were also incorporated along the longitudinal edges of the handle.
-
-<strong><u>CAD Model</u></strong>
+**<u>CAD Model</u>**
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
 
@@ -1235,7 +1233,7 @@ $$
 \boxed{V = 9.263 \text{ in}^3}
 $$
 
-Using the density of Aluminum 7475 obtained from Granta, the total weight was calculated as follows (note that this value is similar to the derived MATLAB weight):
+Using the density of Aluminum 7475-T7351 obtained from Granta, the total weight was calculated as follows (note that this value is similar to the derived MATLAB weight):
 
 $$
 W = \rho V
@@ -1281,7 +1279,7 @@ This cost represents the estimated raw material cost of the finished geometry an
   Table 5: Environmental and Economic Properties
 </span>
 
-Aluminum 7475 satisfies the environmental and manufacturing screening criteria established during material selection in Granta. Its recyclability allows the material to be recovered at the end of the product's service life, while its machinability makes conventional manufacturing methods feasible. Its corrosion resistance is also beneficial for maintaining the durability of the wrench when exposed to moisture during use.
+Aluminum 7475-T7351 satisfies the environmental and manufacturing screening criteria established during material selection in Granta. Its recyclability allows the material to be recovered at the end of the product's service life, while its machinability makes conventional manufacturing methods feasible. Its corrosion resistance is also beneficial for maintaining the durability of the wrench when exposed to moisture during use.
 
 Additional surface treatments could be considered to improve corrosion resistance and wear resistance, particularly around the square drive.
 
@@ -1289,24 +1287,34 @@ Additional surface treatments could be considered to improve corrosion resistanc
 
 #### Reflection
 
-<strong><u>1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?</u></strong>
+**<u>1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?</u>**
 
-Beyond the factors considered in this project, I would evaluate the environmental impact of material extraction, manufacturing energy consumption, material waste, and the overall service life of the torque wrench. From an economic standpoint, I would consider machining costs, labor, tooling, production volume, and market competitiveness. I would also prioritize user safety through ergonomic handle design, reliable torque indication, and protection against unexpected failure. Surface finish, grip comfort, and overall appearance would also influence the marketability of the product.
+Beyond the factors considered in this project, I would evaluate the environmental impact of material extraction, manufacturing energy consumption, material waste, and the overall service life of the torque wrench.     
 
-<br>
+From an economic standpoint, I would consider machining costs, labor, tooling, production volume, and market competitiveness.     
 
-<strong><u>2. What additional information, knowledge, and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?</u></strong>
-
-I would need to develop a greater understanding of manufacturing processes, machining tolerances, heat treatments, and surface finishing techniques. Additionally, I would need to investigate the industry standards governing torque wrench accuracy, calibration, and safety. Further knowledge of fatigue testing, contact mechanics, and experimental validation would allow me to better evaluate the reliability of the square drive and handle. A more detailed understanding of manufacturing economics would also be necessary to accurately estimate the total production cost.
+I would also prioritize user safety through ergonomic handle design, reliable torque indication, and protection against unexpected failure. Surface finish, grip comfort, and overall appearance would also influence the marketability of the product.    
 
 <br>
 
-<strong><u>3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?</u></strong>
+**<u>2. What additional information, knowledge, and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?</u>**
 
-I would seek guidance from experienced engineers, machinists, material suppliers, and other professionals with relevant industry experience. I would also consult engineering handbooks, peer-reviewed publications, manufacturer specifications, and industry standards published by organizations such as ASTM, ASME, and ISO. Additionally, I would pursue hands-on experience through prototyping, machining, and experimental testing to develop a better understanding of the relationship between theoretical engineering principles and practical manufacturing limitations.
+I would need to develop a greater understanding of manufacturing processes, machining tolerances, heat treatments, and surface finishing techniques. Additionally, I would need to investigate the industry standards governing torque wrench accuracy, calibration, and safety.      
+
+Further knowledge of fatigue testing and experimental validation would allow me to better evaluate the reliability of the square drive and handle. A more detailed understanding of manufacturing economics would also be necessary to accurately estimate the total production cost.
 
 <br>
 
-<strong><u>4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?</u></strong>
+**<u>3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?</u>**
 
-Lifelong learning is essential for engineers because technologies, materials, manufacturing processes, and industry standards are constantly evolving. This project demonstrated that even a seemingly simple mechanical component requires knowledge across multiple areas of engineering to develop a reliable and commercially viable product. Throughout my career, I envision myself continuously developing my technical skills by pursuing personal engineering projects, learning from experienced professionals, exploring new technologies, and seeking opportunities to apply my knowledge to unfamiliar problems. I believe that maintaining curiosity and a willingness to learn will be essential to my development as an engineer.
+I would seek guidance from experienced engineers, machinists, and other professionals with relevant industry experience either within Cornell or elsewhere. I would also consult engineering handbooks, peer-reviewed publications, manufacturer specifications, and industry standards published by trsuted organizations such as ASTM.    
+
+Additionally, I would pursue hands-on experience through prototyping, machining, and experimental testing to develop a better understanding of the relationship between theoretical engineering principles and practical manufacturing limitations.
+
+<br>
+
+*8<u>4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?</u>**
+
+Lifelong learning is essential because technologies, materials, manufacturing processes, and industry standards are constantly evolving. This project demonstrated that even a seemingly simple mechanical component requires knowledge across multiple areas of engineering to develop a reliable and commercially viable product.    
+
+Throughout my career, I see myself continuously developing my technical skills by pursuing personal engineering projects, learning from experienced professionals, exploring new technologies, and seeking opportunities to apply my knowledge to unfamiliar problems. I believe that maintaining curiosity and a willingness to learn will be essential to my development as an engineer.
