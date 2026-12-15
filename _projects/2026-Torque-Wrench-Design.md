@@ -4,6 +4,7 @@ title: Torque Wrench Design
 description: End of the class materials torque wrench design project for university fifth semester engineering course
 technologies: [MATLAB, Granta, ANSYS, Fusion 360]
 image: /assets/images/torque_wrench2.png
+published: true
 ---
 <script>
   window.MathJax = {

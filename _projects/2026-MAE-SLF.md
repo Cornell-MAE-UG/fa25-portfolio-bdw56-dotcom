@@ -4,6 +4,7 @@ title: Open Design Project
 description: Group project focusing on the lanternfly infestation and their effects on the grape industry 
 technologies: [GoodNotes, Fusion360, Google Docs, Overleaf]
 image: /assets/images/lanternfly3.png
+published: true
 ---
 **Class:** Cornell University MAE 2250 Introduction to Mechanical Design
 <br>

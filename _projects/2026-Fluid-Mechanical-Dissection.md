@@ -4,6 +4,7 @@ title: Fluid-Mechanical Dissection
 description: End of the class fluid dynamics group teardown and analysis of a fluid machine for university fifth semester engineering course
 technologies: [Shop tools, Google Slides, Google Vids]
 image: /assets/images/weedwacker3.png
+published: true
 ---
 **Class:** Cornell University MAE 3230 How Fluid Machines Work
 <br>
