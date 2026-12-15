@@ -6,7 +6,7 @@ permalink: /cv/
 
 ## Curriculum Vitae
 
-<a href="{{ '/assets/Git Bennett_Wehibe_College_Resume.pdf' | relative_url }}"
+<a href="{{ '/assets/Bennett_Wehibe_College_Resume.pdf' | relative_url }}"
    download
    style="display: inline-block;
           background-color: #363c50;
