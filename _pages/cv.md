@@ -18,9 +18,6 @@ permalink: /cv/
   Download Résumé (PDF)
 </a>
 
-<br>
-<br>
-
 **Email:** [bdw56@cornell.edu](mailto:bdw56@cornell.edu)  
 **Phone:** 717-917-5035  
 **LinkedIn:** [linkedin.com/in/bennett-wehibe](https://www.linkedin.com/in/bennett-wehibe/)
@@ -161,7 +158,7 @@ reports, please visit my [Engineering Projects Portfolio]({{ '/projects/' | rela
 
 - **Programming:** Python, Java, MATLAB
 - **CAD & Engineering Software:** Autodesk Fusion 360, ANSYS, Granta EduPack
-- **Fabrication & Manufacturing:** 3D Printing, Manual Lathe, Milling Machine, Bandsaw, Cornell Machine Shop Qualified
-- **Laboratory & Analysis:** Microsoft Excel, Scanning Tunneling Microscopy (STM), Atomic Force Microscopy (AFM), Engineering Data Analysis
+- **Fabrication & Manufacturing:** 3D Printing, Cornell Machine Shop Qualified (Manual Lathe, Mill, Bandsaw)
+- **Laboratory & Analysis:** Microsoft Excel, Scanning Tunneling Microscopy (STM), Atomic Force Microscopy (AFM)
 
 ---
