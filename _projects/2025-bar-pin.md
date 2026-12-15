@@ -4,6 +4,7 @@ title: ENGRD 2020 Optimizing Rigid Rod and Pin Setup
 description: In a confined space, find the most mass and highest height that a linear actuator can push a weight to along a rigid bar
 technologies: [GoodNotes Drawings, Desmos, Google Sheets]
 image: /assets/images/bar2.png
+published: false
 ---
 
 Part 1: I needed to design a mechanism to lift max possible weight to highest possible height with constraints:
