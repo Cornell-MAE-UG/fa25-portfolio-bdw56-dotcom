@@ -1086,7 +1086,7 @@ A displacement boundary condition was applied to the square drive to constrain t
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
 
   <div style="width: 96%; text-align: center;">
-    <img src="{{ '/assets/images/torque_wrench_design_displacement.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
+    <img src="{{ '/assets/images/torque_wrench_design_boundary.png' | relative_url }}" style="width: 100%; display: block; margin-bottom: 8px;">
     <span style="font-weight: bold; font-size: 0.75em; display: block; line-height: 1.2;">
       Figure 10: Final Design Displacement Boundary Condition
     </span>
